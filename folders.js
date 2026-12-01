@@ -20,13 +20,14 @@ function eventFolder(e){
  return venue?placeFolder(venue):/театр/i.test(e.venue)?'theatre':/cinema|кино/i.test(e.venue)?'cinema':/концерт|филармони|ДК/i.test(e.venue)?'concerts':'';
 }
 function folderHome(){
- return '<h2>Выбери вид отдыха</h2><div class="folders">'+folders.map(([id,name,img])=>'<a class="folder" href="#section-'+id+'"><img src="'+(window.offlineFiles?.['venues/'+img+'.webp']||'venues/'+img+'.webp')+'" alt=""><span>'+name+' <b aria-hidden="true">↗</b></span></a>').join('')+'</div>';
+ return '<h2>Выбери вид отдыха</h2><div class="folders">'+folders.filter(f=>f[0]!=='night'||adultMode()).map(([id,name,img])=>'<a class="folder" href="#section-'+id+'"><img src="'+(window.offlineFiles?.['venues/'+img+'.webp']||'venues/'+img+'.webp')+'" alt=""><span>'+name+' <b aria-hidden="true">↗</b></span></a>').join('')+'</div>';
 }
 function folderPage(folder){
  const [id,title]=folder;
+ if(id==='night'&&!adultMode())return '<a href="#home">← Все разделы</a><p>Раздел 18+ скрыт семейным режимом.</p>';
  const venues=places.filter(p=>placeFolder(p)===id);
  const start=today(),end=weekEnd(start);
- const shows=events.filter(e=>eventFolder(e)===id&&e.date>=start&&e.date<=end).sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time));
+ const shows=events.filter(e=>eventFolder(e)===id&&upcoming(e)&&(adultMode()||!adultEvent(e))&&e.date>=start&&e.date<=end).sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time));
  let html='<a href="#home">← Все разделы</a><h2 class="section-title">'+title+'</h2>';
  if(venues.length)html+=grid(venues.map(placeCard));
  if(shows.length||id==='sport'){
