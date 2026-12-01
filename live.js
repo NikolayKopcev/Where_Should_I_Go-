@@ -17,7 +17,7 @@
     if((location.hash.startsWith('#section-')||location.hash==='#agenda')){const open=[...panel.querySelectorAll('details[open]')].map(d=>d.querySelector('summary').firstChild.textContent);render();panel.querySelectorAll('details').forEach(d=>{d.open=open.includes(d.querySelector('summary').firstChild.textContent)})};
   }
   async function refresh(force=false){
-    if(fetching||document.hidden||(!force&&Date.now()-lastTry<60000))return;
+    if(fetching||document.hidden||(!force&&Date.now()-lastTry<60000))return false;
     fetching=true;
     lastTry=Date.now();
     try{
@@ -32,13 +32,25 @@
       }
       display(feed);
       try{localStorage.setItem(storageKey,JSON.stringify(feed))}catch{}
+      return true;
     }catch{
       if(latest)display(latest,true);
       else{feedNote='Свежую афишу получить не удалось. Показана подборка от 28 ноября 2026 г.';if((location.hash.startsWith('#section-')||location.hash==='#agenda')){const open=[...panel.querySelectorAll('details[open]')].map(d=>d.querySelector('summary').firstChild.textContent);render();panel.querySelectorAll('details').forEach(d=>{d.open=open.includes(d.querySelector('summary').firstChild.textContent)})}}
+    return false;
     }finally{fetching=false}
   }
   if(valid(window.bundledWeek)&&window.bundledWeek.through>=today()) display(window.bundledWeek,true);
   try{const saved=JSON.parse(localStorage.getItem(storageKey));if(valid(saved)&&saved.through>=today()&&(!latest||saved.updatedAt>=latest.updatedAt))display(saved,true)}catch{}
+  const button=document.createElement('button');
+  button.type='button';button.textContent='Обновить информацию ↻';
+  const status=document.createElement('span');status.setAttribute('role','status');
+  status.style.fontSize='0.8rem';
+  document.querySelector('nav').append(button,status);
+  button.addEventListener('click',async()=>{
+    button.disabled=true;status.textContent='Проверяем афишу…';
+    try{const ok=await refresh(true);status.textContent=ok?'Афиша обновлена · '+timestamp(latest.updatedAt):'Нет свежих данных или обновление уже выполняется.';}
+    finally{button.disabled=false;}
+  });
   refresh(true);
   setInterval(refresh,5*60*1000);
   document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()});
