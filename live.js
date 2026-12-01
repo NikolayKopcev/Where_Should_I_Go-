@@ -11,10 +11,10 @@
   }
   function display(feed,stale=false){
     latest=feed;
-    events.splice(0,events.length,...feed.events.filter(e=>!/фараон|клуб nyx/i.test(e.venue)));
+    events.splice(0,events.length,...feed.events);
     const note=stale?'Сохранённая афиша':feed.status==='partial'?'Часть площадок ответила':'Расписание обновлено';
     feedNote=note+' · '+timestamp(feed.updatedAt)+'.';
-    if(location.hash.startsWith('#section-')){const open=[...panel.querySelectorAll('details[open]')].map(d=>d.querySelector('summary').firstChild.textContent);render();panel.querySelectorAll('details').forEach(d=>{d.open=open.includes(d.querySelector('summary').firstChild.textContent)})};
+    if((location.hash.startsWith('#section-')||location.hash==='#agenda')){const open=[...panel.querySelectorAll('details[open]')].map(d=>d.querySelector('summary').firstChild.textContent);render();panel.querySelectorAll('details').forEach(d=>{d.open=open.includes(d.querySelector('summary').firstChild.textContent)})};
   }
   async function refresh(force=false){
     if(fetching||document.hidden||(!force&&Date.now()-lastTry<60000))return;
@@ -34,7 +34,7 @@
       try{localStorage.setItem(storageKey,JSON.stringify(feed))}catch{}
     }catch{
       if(latest)display(latest,true);
-      else{feedNote='Свежую афишу получить не удалось. Показана подборка от 28 ноября 2026 г.';if(location.hash.startsWith('#section-')){const open=[...panel.querySelectorAll('details[open]')].map(d=>d.querySelector('summary').firstChild.textContent);render();panel.querySelectorAll('details').forEach(d=>{d.open=open.includes(d.querySelector('summary').firstChild.textContent)})}}
+      else{feedNote='Свежую афишу получить не удалось. Показана подборка от 28 ноября 2026 г.';if((location.hash.startsWith('#section-')||location.hash==='#agenda')){const open=[...panel.querySelectorAll('details[open]')].map(d=>d.querySelector('summary').firstChild.textContent);render();panel.querySelectorAll('details').forEach(d=>{d.open=open.includes(d.querySelector('summary').firstChild.textContent)})}}
     }finally{fetching=false}
   }
   if(valid(window.bundledWeek)&&window.bundledWeek.through>=today()) display(window.bundledWeek,true);
