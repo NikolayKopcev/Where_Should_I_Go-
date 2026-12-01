@@ -67,7 +67,8 @@
       const b=el('button','Отзывы и фото');b.type='button';b.dataset.reviews='';b.onclick=()=>showVenue(card.dataset.venue).catch(e=>notice.textContent=e.message);(card.querySelector('.actions')||card).append(b)});
   }
   const panel=document.getElementById('panel');if(panel)new MutationObserver(attach).observe(panel,{childList:true,subtree:true});attach();
-  const profileButton=el('button','Профиль');profileButton.onclick=()=>{currentVenue='';showProfile()};document.querySelector('footer')?.prepend(profileButton);
+  const profileButton=el('button','Профиль');profileButton.onclick=()=>{currentVenue='';showProfile()};document.querySelector('header')?.append(profileButton);
+  const ageLabel=el('label','18+ '),ageToggle=el('input');ageToggle.type='checkbox';ageToggle.checked=adultMode();ageToggle.setAttribute('aria-label','Мне исполнилось 18 лет');ageToggle.onchange=()=>{try{localStorage.setItem('barnaul-adult-v1',ageToggle.checked?'yes':'no')}catch{}render()};ageLabel.append(ageToggle);document.querySelector('header')?.append(ageLabel);
   if(key)api('profile').then(applyProfile).catch(()=>{});
   if(location.hash==='#moderation'){
     screen('Проверка отзывов');const secret=field('Ключ модератора',el('input'));secret.type='password';let batch=el('section');dialog.append(batch);
