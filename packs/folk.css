@@ -1,0 +1,3 @@
+/* theme-pack-11 */
+:root[data-theme=folk][data-decor=folk] .guide-settings summary{border:3px double var(--line)}
+:root[data-theme=folk][data-decor=folk] .folder{border-style:double;border-width:3px}

@@ -1,0 +1,1 @@
+window.guideCity9="Барнаул";try{const c=localStorage.getItem("guide-city9");if(c==="Барнаул"||c==="Республика Алтай"||c==="Алтайский край"||(["Бийск","Рубцовск","Белокуриха","Алтайский край"].includes(c)&&localStorage.getItem("guide-city-pack:"+c)))window.guideCity9=c}catch{}

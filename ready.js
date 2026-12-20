@@ -1,0 +1,1 @@
+document.documentElement.classList.remove("boot9");if(window.KUDA_DESKTOP&&document.querySelector('#update928')&&document.querySelector('#panel')?.childElementCount){try{sessionStorage.removeItem('kuda-boot-pending')}catch{}}

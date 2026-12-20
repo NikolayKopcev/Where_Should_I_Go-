@@ -1,0 +1,131 @@
+.mobile50 .mobile50-controls{align-items:center}
+.mobile50 button.mobile50-version{border-radius:11px;font-size:.88rem;text-decoration:underline;text-underline-offset:3px}
+.mobile50-status{font-size:.9rem}
+.mobile50 [hidden],.mobile50-dialog [hidden],.mobile50-status:empty{display:none!important}
+.mobile50 button:disabled{opacity:.7;cursor:progress}
+.gallery-entry928{display:inline-flex;align-items:center;gap:12px;border:1px solid var(--line);border-radius:14px;margin:0 0 15px;overflow:hidden;padding-right:18px;text-decoration:none;background:var(--surface);max-width:100%}
+.gallery-entry928 img{width:clamp(72px,18vw,136px);align-self:stretch;object-fit:cover;min-height:76px;max-height:105px}
+.gallery-entry928 span{padding-block:7px;line-height:1.35}
+.gallery-entry928 strong{display:block;font: bold 1.24rem Georgia,serif}
+.gallery-entry928 small{font-size:.875rem}
+.gallery-entry928:hover,.gallery-entry928:focus-visible{outline:2px solid currentColor}
+:root[data-theme] .card .venue-art90 .venue-art-zoom img,.venue-art90 .venue-art-zoom img{aspect-ratio:1.51;max-height:none;object-fit:cover;width:100%;margin:0}
+:root[data-theme] .venue-art90 button.venue-art-zoom{display:block;width:100%;max-width:none;min-height:0;border:0;padding:0;margin:0;border-radius:0;cursor:zoom-in}
+:root[data-theme] .venue-art90.venue-art-error button.venue-art-zoom{display:none}
+.venue-art90.venue-art-error:before{content:'Не удалось открыть рисунок';padding:12px;display:block}
+.venue-image.venue-art90 figcaption,.venue-original90{font-size:.875rem;line-height:1.4}
+.venue-original90 button{margin:8px 0}
+:root[data-theme] dialog.kuda-dialog928{padding:clamp(14px,3vw,26px);color:var(--ink);background:var(--paper);width:min(560px,calc(100vw - 20px));max-width:100%;max-height:92vh;max-height:92dvh;border:1px solid var(--line);border-radius:18px;overscroll-behavior:contain}
+:root[data-theme] dialog.kuda-dialog928::backdrop{background:#031c1cc9}
+:root[data-theme] dialog#art928{width:min(840px,calc(100vw - 20px))}
+:root[data-theme] dialog.kuda-dialog928 .heading928{display:flex;position:static;align-items:center;justify-content:space-between;gap:8px;flex-wrap:nowrap;margin:0 0 14px;padding:0;width:100%;min-height:0;background:none;border:0;box-shadow:none}
+:root[data-theme] .kuda-dialog928 h2{color:inherit;margin:0;line-height:1.16;font-size:clamp(22px,5vw,32px);overflow-wrap:anywhere}
+.kuda-dialog928 button{min-height:44px}
+.kuda-dialog928 .dismiss928{width:44px;flex-shrink:0;padding:0;font:24px/1 system-ui}
+#art928 img{display:block;margin:auto;border-radius:10px;width:100%;max-height:57vh;object-fit:contain}
+.kuda-dialog928 form{display:grid;grid-template-columns:minmax(0,1fr);gap:13px}
+.kuda-dialog928 p{margin:10px 0;overflow-wrap:anywhere}
+.kuda-dialog928 label{display:grid;gap:6px;min-width:0;font-weight:600}
+:root[data-theme] .kuda-dialog928 :is(textarea,select){color:inherit;background:var(--surface);border:1px solid var(--line);border-radius:10px;width:100%;font:400 1rem/1.35 system-ui;min-width:0;resize:vertical;padding:10px}
+.kuda-dialog928 textarea::placeholder{color:inherit;opacity:.76}
+.kuda-dialog928 label.include928{display:flex;align-items:center;gap:9px;font-weight:400;font-size:.9rem;overflow-wrap:anywhere}
+.kuda-dialog928 .include928 input{flex:0 0 19px;width:19px;height:19px}
+.kuda-dialog928 .notice928{background:var(--surface);padding:10px 12px;border-left:3px solid var(--line);border-radius:6px;margin:0;font-size:.9rem}
+.kuda-dialog928 [role=status]:empty{display:none}
+.kuda-dialog928 summary{cursor:pointer}
+.choice928,.report-actions928{display:flex;flex-wrap:wrap;gap:8px}
+.choice928{margin-top:12px;justify-content:center}
+:root[data-theme] .kuda-dialog928 :is([aria-pressed=true],[type=submit]){color:var(--on-action);background:var(--action);font-weight:700}
+@media(max-width:520px){.report-actions928 button[type=submit]{width:100%}.mobile50-controls button{flex:1 1 43%;padding:8px 6px;white-space:normal}}
+:root[data-theme] .card .venue-art90 .venue-art-zoom img{width:100%!important;height:auto!important;max-width:none!important;display:block;aspect-ratio:3/2;object-fit:cover;object-position:center center;border-radius:0}
+:root[data-theme] .venue-art90 .venue-art-zoom{overflow:hidden;line-height:0}
+.district-home928 [hidden]{display:none!important}
+.district-home928 h2{margin-bottom:10px}
+.district-home928 h3{margin:1.55rem 0 .72rem}
+.district-home928 h3 span{font-size:.87em;font-weight:400}
+.find928,.switch928{display:flex;flex-wrap:wrap;gap:10px;margin:1.1rem 0}
+.find928 input{flex:1 1 260px;min-width:0;width:100%;padding:.75rem}
+.find928 button,.switch928 a.btn{min-height:44px;padding:.7rem 1rem}
+:root[data-theme] .switch928 a[aria-current],:root[data-theme] #has-dates928[aria-pressed=true]{color:var(--paper);background:var(--ink)}
+.districts928{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(275px,100%),1fr));gap:12px}
+:root[data-theme] a.district928{display:flex;flex-direction:column;min-width:0;gap:.45rem;background:var(--surface);border:1px solid var(--line);border-radius:14px;color:var(--ink);padding:1rem;text-decoration:none}
+:root[data-theme] a.district928:is(:hover,:focus-visible){outline:2px solid currentColor;outline-offset:1px}
+.district928 strong{font:700 1.15rem/1.26 Georgia,serif;overflow-wrap:anywhere}
+
+.district928 span,.fine928,.hours928{font-size:.92rem;line-height:1.45}
+.district928 .tally928{display:flex;align-items:center;gap:.8rem;margin-top:auto;padding-top:.45rem;flex-wrap:wrap}
+.district928 .tally928 b{font-size:.88rem;line-height:1.35;padding:4px 9px;border-radius:7px;border:1px solid var(--line)}
+.district928:not([data-shows="0"]) .tally928 b{background:var(--ink);color:var(--paper)}
+:root[data-theme] header .city select{max-width:min(95vw,210px)}
+@media(max-width:600px){:root[data-theme] header .city{max-width:100%;display:flex;flex-wrap:wrap}:root[data-theme] header .city label{font-size:.82rem}.districts928{gap:.65rem}.find928 button{width:100%}.switch928 a.btn{flex-grow:1}}
+
+/* Device dialogs inherit the selected palette and keep actions reachable. */
+:root[data-theme] dialog.profile929,:root[data-theme] dialog.mobile50-dialog,
+:root[data-theme] .guide-settings dialog.settings-body {
+ position:fixed; inset:0; margin:auto; width:min(540px,calc(100vw - 24px));max-width:100%;
+ padding:0 18px 20px;max-height:90vh;max-height:90dvh;overflow:auto;overscroll-behavior:contain;
+ color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:18px;
+ font:400 1rem/1.45 system-ui,sans-serif;box-shadow:0 12px 56px #0006;text-align:left;
+}
+:root[data-theme] dialog::backdrop{background:#040e10a8}
+body:has(dialog[open]){overflow:hidden}
+:root[data-theme] .bar929{display:flex;position:sticky;top:0;z-index:4;align-items:center;justify-content:space-between;gap:10px;background:var(--paper);margin-bottom:14px;padding:12px 0;border-bottom:1px solid var(--line)}
+:root[data-theme] .bar929 h2{margin:0;font:bold clamp(1.27rem,4.7vw,1.65rem)/1.12 Georgia,serif;min-width:0;overflow-wrap:break-word}
+:root[data-theme] .bar929 button{margin:0;flex-shrink:0;font-size:.93rem;padding:8px 12px}
+:root[data-theme] dialog:is(.profile929,.settings-body,.mobile50-dialog) :is(button,input,select){
+ background:var(--surface);color:var(--ink);border-color:var(--line);max-width:100%;min-height:44px;white-space:normal;line-height:1.35
+}
+:root[data-theme] dialog:is(.profile929,.settings-body,.mobile50-dialog) input[type=checkbox]{min-height:0}
+:root[data-theme] dialog:is(.profile929,.settings-body,.mobile50-dialog) button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+:root[data-theme] dialog.profile929>p{margin:.65rem 0;color:var(--muted);font-size:.93rem}
+:root[data-theme] dialog.profile929>p:empty{display:none}
+:root[data-theme] dialog.profile929>label,:root[data-theme] dialog.profile929>button{margin-top:10px;display:block;width:100%}
+:root[data-theme] .profile929>label input{display:block;margin-top:6px;width:100%}
+:root[data-theme] dialog.profile929>label+button,:root[data-theme] .guide-settings dialog #guide-theme-gallery-open{background:var(--action);color:var(--on-action);font-weight:700}
+:root[data-theme] dialog.profile929 h3{font-size:1.31rem;margin:22px 0 10px}
+.profile929 article p{margin:.5em 0}
+.profile929 .stats929{display:grid;gap:7px;grid-template-columns:repeat(auto-fit,minmax(8.5rem,1fr));margin:16px 0}
+.profile929 .stats929>div{display:flex;flex-flow:column;gap:5px;padding:11px;border:1px solid var(--line);border-radius:12px;font-size:.94rem;word-break:normal;overflow-wrap:normal}
+.profile929 .stats929 strong{font-size:1.22rem}
+@media(max-width:530px){.profile929 .stats929{grid-template-columns:1fr}.profile929 .stats929>div{flex-direction:row-reverse;justify-content:space-between;align-items:center;padding:7px 12px}}
+:root[data-theme] .guide-settings dialog.settings-body label{font-size:1rem;gap:6px}
+:root[data-theme] .guide-settings dialog.settings-body :is(select,button){font-size:.95rem}
+:root[data-theme][data-variant] .settings-body #guide-variant-preview{height:auto;aspect-ratio:2/1;margin-block:12px 4px}
+:root[data-theme] .settings-body .pack9{border-top:1px solid var(--line);padding-top:16px;margin-top:18px}
+:root[data-theme] header .city [role=status]{flex:1 1 100%;font-size:.9rem}
+:root[data-theme] header .city [role=status]:empty{display:none}
+:root[data-theme] .card .venue-art90 img.art929{display:block;width:100%;max-width:none;max-height:none;height:auto;aspect-ratio:3/2;object-fit:cover}
+:root[data-theme] .card [data-local-actions]{display:grid;grid-template-columns:1fr 1.15fr;gap:9px;width:100%;margin-top:12px}
+:root[data-theme] .card [data-local-actions] button{padding:8px 5px;min-height:46px;white-space:normal;line-height:1.25}
+:root[data-theme] .card [data-local-actions] :is([aria-pressed=true],button:disabled){color:var(--on-action);background:var(--action);opacity:1;font-weight:650}
+:root[data-theme][data-variant] body footer{background:linear-gradient(#061218d9,#061218e6),var(--header-art) center/cover!important;color:#fff6de}
+:root[data-theme][data-variant] body footer :is(a,span,strong,.outpost-credits){color:#fff6de}
+:root[data-theme] .theme-gallery13 .theme-gallery-head13 h2{font-size:clamp(20px,4.1vw,30px);line-height:1.18}
+@media(max-width:600px){
+ :root[data-theme] .guide-settings dialog.settings-body{width:100vw;height:100vh;height:100dvh;max-height:100vh;max-height:100dvh;border:0;border-radius:0;padding-inline:16px;padding-bottom:calc(22px + env(safe-area-inset-bottom))}
+ :root[data-theme] .theme-gallery13 .theme-gallery-head13{display:grid;grid-template-columns:1fr auto;gap:8px}
+ :root[data-theme] .theme-gallery13 .theme-gallery-head13>div{display:contents}
+ .theme-gallery-head13 h2{grid-column:1;grid-row:1}
+ .theme-gallery-head13 p{grid-column:1/-1;grid-row:2}
+ .theme-gallery-head13 button{grid-column:2;grid-row:1}
+ :root[data-theme] header .city{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px;width:100%;align-items:center}
+ :root[data-theme] header .city #guide-city15{width:100%;max-width:none;font-size:.92rem;padding-inline:8px 21px}
+ :root[data-theme] header .city [role=status]{grid-column:1/-1}
+ :root[data-theme] .mobile50-dialog>button{width:100%;margin:5px 0}
+}
+
+/* 9.0.5: compact mobile layout, without changing theme palettes. */
+@media(max-width:600px){
+ :root[data-theme] .card{min-width:0;overflow-wrap:anywhere}
+ :root[data-theme] .card .actions{gap:7px;width:100%}
+ :root[data-theme] .card .actions :is(button,a){max-width:100%;white-space:normal;overflow-wrap:anywhere;line-height:1.35}
+ :root[data-theme] .mobile50{padding:9px;margin:8px 0 14px;gap:6px}
+ :root[data-theme] .mobile50-controls{gap:6px;width:100%}
+ :root[data-theme] .mobile50-controls button{font-size:.86rem;min-height:44px}
+ :root[data-theme] .bar929{background:var(--paper);isolation:isolate}
+ :root[data-theme] .bar929 h2{font-size:1.2rem}
+ :root[data-theme] .bar929 button{padding:8px;max-width:42%;white-space:normal}
+ :root[data-theme] .folder span{min-width:0;overflow-wrap:anywhere}
+ :root[data-theme] .discover70 select{min-width:0;max-width:100%}
+}
+#copy-plan905+textarea{width:100%;min-height:8em;font:inherit;color:inherit;background:var(--surface,var(--paper));border:1px solid var(--line);border-radius:8px}

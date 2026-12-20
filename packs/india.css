@@ -1,0 +1,3 @@
+/* theme-pack-11 */
+:root[data-theme=india][data-decor=india] .guide-settings summary{border:3px double var(--line)}
+:root[data-theme=india][data-decor=india] .folder{border-style:double;border-width:3px}
