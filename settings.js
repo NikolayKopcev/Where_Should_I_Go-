@@ -78,6 +78,9 @@
 Выбрать места →|Explore places →|浏览地点 →|जगहें चुनें →|Орын таңдау →|Orte entdecken →
 Расставь остановки и выбери время посещения. План сохраняется на этом устройстве.|Order your stops and set visit times. Your plan is saved on this device.|调整站点顺序和到访时间。行程保存在此设备上。|पड़ावों का क्रम और समय चुनें। योजना इस डिवाइस पर सहेजी जाती है।|Аялдамалар реті мен уақытын таңдаңыз. Жоспар осы құрылғыда сақталады.|Ordne die Stationen und lege Besuchszeiten fest. Der Plan wird auf diesem Gerät gespeichert.
 Выбери место или событие и нажми «В мой день». Здесь появится твой маршрут.|Choose a place or event and tap “Add to my day” to build your itinerary.|选择地点或活动并点击“加入行程”，即可在此规划路线。|जगह या कार्यक्रम चुनकर “मेरे दिन में जोड़ें” दबाएँ। आपका मार्ग यहाँ दिखेगा।|Орын не шараны таңдап, «Жоспарыма қосу» түймесін басыңыз. Бағыт осында көрсетіледі.|Wähle einen Ort oder ein Event und tippe auf „Zum Tagesplan“.
+Фотография|Photograph|照片|फ़ोटोग्राफ़|Фотосурет|Foto
+Исторический источник ↗|Historical source ↗|历史资料来源 ↗|ऐतिहासिक स्रोत ↗|Тарихи дереккөз ↗|Historische Quelle ↗
+Фотографии на городском сайте ↗|Photos on city website ↗|市政网站照片 ↗|नगर वेबसाइट पर तस्वीरें ↗|Қала сайтындағы фотосуреттер ↗|Fotos auf der Stadtwebsite ↗
 Фотографии|Photos|照片|तस्वीरें|Фотосуреттер|Fotos
 Найти фотографии места ↗|Find venue photos ↗|查找场所照片 ↗|जगह की तस्वीरें खोजें ↗|Орынның фотоларын іздеу ↗|Fotos des Ortes suchen ↗
 Источник фотографии ↗|Photo source ↗|照片来源 ↗|तस्वीर का स्रोत ↗|Фотосурет дереккөзі ↗|Bildquelle ↗
@@ -383,11 +386,11 @@ Android-приложение. Каталог и городские дополн�
     const cards=root.matches?.('.card')?[root]:Array.from(root.querySelectorAll?.('.card')||[]);
     cards.forEach(card=>{
       const image=card.querySelector('.venue-image'),name=card.querySelector('h3')?.textContent;
-      if(!card.dataset.venue||!name||image?.classList.contains("venue-art-approved")||card.querySelector('.venue-gallery'))return;
+      if(!card.dataset.venue||!name||(image?.classList.contains("venue-art-approved")||image?.classList.contains("house-photo"))||card.querySelector('.venue-gallery'))return;
       const venue=window.places?.find(p=>p.name===card.dataset.venue);
       if(!venue)return;
       const more=document.createElement('details');more.className='venue-gallery';
-      const title=document.createElement('summary');title.textContent='Фотографии';more.append(title);
+      const title=document.createElement('summary');title.textContent=card.classList.contains('house-card')?'Найти фотографии места ↗':'Фотографии';more.append(title);
       const galleryLink=(href,label)=>{const a=document.createElement('a');a.href=href;a.rel='external noreferrer';a.textContent=label;return a;};
       if(archived[name]&&!window.venueArtRegistry?.[card.dataset.venue]){
         const [dir,file,year]=archived[name],photo=document.createElement('img');
@@ -398,6 +401,7 @@ Android-приложение. Каталог и городские дополн�
         const byline=document.createElement('small');byline.append("Muad’Dib · "+year+" · ",galleryLink('https://creativecommons.org/licenses/by-sa/3.0/','CC BY-SA 3.0'));
         more.append(photo,byline,galleryLink(source,'Источник фотографии ↗'));
       }
+      if(venue.name==='Универмаг торгового дома Суховых')more.append(galleryLink('https://guestcard.barnaul.org/objects/where_visit/Monuments/univermag-torgovogo-doma-d-n-sukhova-synovya/','Фотографии на городском сайте ↗'));
       more.append(galleryLink('https://yandex.ru/images/search?text='+encodeURIComponent((window.guideCity9||'Барнаул')+' '+venue.name+' '+venue.address),'Найти фотографии места ↗'));
       (image||card.querySelector('h3')).after(more);
     });

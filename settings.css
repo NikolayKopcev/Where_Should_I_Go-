@@ -264,3 +264,10 @@
 .card.added926 .tag.date{white-space:normal;line-height:1.45}
 .daygroup .daygroup{margin-inline:0;padding-inline:.3rem}
 .daygroup .daygroup>summary{font-size:1rem}
+
+/* Heritage cards: no forced vertical stretching or cropping of documentary photographs. */
+.grid > .house-card{align-self:start}
+.card.house-card .actions{margin-top:0}
+.card.house-card .house-photo img{display:block;width:100%;height:auto;max-height:300px;aspect-ratio:3/2;object-fit:contain;background:var(--surface);border-radius:0}
+.house-photo figcaption{font-size:.84rem}
+.house-card h3,.house-card .subtle{overflow-wrap:anywhere}
