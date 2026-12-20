@@ -480,3 +480,13 @@ window.venueHousePhotos = {
     "year": "2016"
   }
 };
+
+window.venueHouseIllustrations = {
+  "Универмаг торгового дома Суховых": {
+    "local": "venues/house-sukhov-illustration.webp",
+    "localSha256": "68a7a0da71adf090e7a007908a608adb0f2220e18eb6ad715a096ec5a294ca90",
+    "source": "https://guestcard.barnaul.org/objects/where_visit/Monuments/univermag-torgovogo-doma-d-n-sukhova-synovya/",
+    "reference": "https://tolknews.ru/fotoreportazi/205679-zhemchuzhina-arhitekturi-v-barnaule-vosstanovili-starinniy-univermag-suhova-foto",
+    "credit": "Художественная иллюстрация с помощью ИИ. Детали могут отличаться."
+  }
+};

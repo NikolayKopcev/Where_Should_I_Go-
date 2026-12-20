@@ -51,6 +51,11 @@ function venueImage(name,section,venue){
   }
   const im=window.venueArtRegistry?.[key];
   if(!im||im.status!=='approved'||!im.art||!im.originalLocal){
+    const illustration=window.venueHouseIllustrations?.[key];
+    if(illustration){
+      const src=window.offlineFiles?.[illustration.local]||illustration.local;
+      return '<figure class="venue-image venue-art90 house-illustration"><img loading="lazy" decoding="async" src="'+esc(src)+'" alt="'+esc(key)+'"><figcaption>'+esc(illustration.credit)+'</figcaption><details class="venue-original90"><summary>Источники и авторство</summary>'+link(illustration.source,'Фотографии на городском сайте')+' · '+link(illustration.reference,'Фоторепортаж о реставрации')+'</details></figure>';
+    }
     const photo=window.venueHousePhotos?.[key];
     if(!photo)return '';
     const src=window.offlineFiles?.[photo.local]||photo.local;

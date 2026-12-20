@@ -268,6 +268,6 @@
 /* Heritage cards: no forced vertical stretching or cropping of documentary photographs. */
 .grid > .house-card{align-self:start}
 .card.house-card .actions{margin-top:0}
-.card.house-card .house-photo img{display:block;width:100%;height:auto;max-height:300px;aspect-ratio:3/2;object-fit:contain;background:var(--surface);border-radius:0}
-.house-photo figcaption{font-size:.84rem}
+.card.house-card .house-photo img,.card.house-card .house-illustration img{display:block;width:100%;height:auto;max-height:300px;aspect-ratio:3/2;object-fit:contain;background:var(--surface);border-radius:0}
+.house-photo figcaption,.house-illustration figcaption{font-size:.84rem}
 .house-card h3,.house-card .subtle{overflow-wrap:anywhere}
