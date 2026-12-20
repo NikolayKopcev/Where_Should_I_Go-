@@ -49,12 +49,12 @@ function venueImage(name,section,venue){
     const caption=kind==='club'?'Районный дом культуры в летнем саду':'Читальный зал с книжными полками и столом у окна';
     return '<figure class="venue-image venue-art90"><img class="art929" loading="lazy" src="'+esc(window.offlineFiles?.[file]||file)+'" alt="'+caption+'"><figcaption>Тематическая иллюстрация с помощью ИИ. Детали могут отличаться.</figcaption></figure>';
   }
-  const im=window.venueArtRegistry?.[key];
+  const im=window.venueArtRegistry?.[key]||window.venueHousePaintings?.[key];
   if(!im||im.status!=='approved'||!im.art||!im.originalLocal){
-    const illustration=window.venueHouseIllustrations?.[key];
+    const illustration=window.venueHousePaintings?.[key]||window.venueHouseIllustrations?.[key];
     if(illustration){
       const src=window.offlineFiles?.[illustration.local]||illustration.local;
-      return '<figure class="venue-image venue-art90 house-illustration"><img loading="lazy" decoding="async" src="'+esc(src)+'" alt="'+esc(key)+'"><figcaption>'+esc(illustration.credit)+'</figcaption><details class="venue-original90"><summary>Источники и авторство</summary>'+link(illustration.source,'Фотографии на городском сайте')+' · '+link(illustration.reference,'Фоторепортаж о реставрации')+'</details></figure>';
+      return '<figure class="venue-image venue-art90 house-illustration"><button type="button" class="venue-art-zoom" data-art928="'+esc(key)+'" aria-label="Рассмотреть иллюстрацию · '+esc(key)+'"><img loading="lazy" decoding="async" src="'+esc(src)+'" alt="'+esc(key)+'"></button><figcaption>'+esc(illustration.credit)+'</figcaption><details class="venue-original90"><summary>Источники и авторство</summary>'+link(illustration.source,'Фотографии на городском сайте')+' · '+link(illustration.reference,'Фоторепортаж о реставрации')+'</details></figure>';
     }
     const photo=window.venueHousePhotos?.[key];
     if(!photo)return '';
@@ -70,7 +70,7 @@ function venueImage(name,section,venue){
 }
 function gallery928(){
   return '<a href="#home">Главная</a><h2>Барнаул в рисунках</h2><p class="subtle">Выберите рисунок, чтобы рассмотреть детали и сравнить с фотографией. Вид зданий и улиц мог измениться.</p>'+
-    grid(Object.entries(window.venueArtRegistry).filter(([n,r])=>r.status==='approved'&&!n.includes('— Романово')).sort(([a],[b])=>Number(b==='Дом под шпилем')-Number(a==='Дом под шпилем')).map(([name])=>'<article class="card gallery928">'+venueImage(name)+'<h3>'+esc(name)+'</h3>'+
+    grid(Object.entries({...window.venueArtRegistry,...window.venueHousePaintings}).filter(([n,r])=>(r.status==='approved'||r.local)&&!n.includes('— Романово')).sort(([a],[b])=>Number(b==='Дом под шпилем')-Number(a==='Дом под шпилем')).map(([name])=>'<article class="card gallery928">'+venueImage(name)+'<h3>'+esc(name)+'</h3>'+
     ((window.guideCity9||'Барнаул')==='Барнаул'?'<a href="#venue-'+encodeURIComponent(name)+'">Карточка места</a>':'')+'</article>'));
 }
 // Network errors leave the attribution and source link intact.

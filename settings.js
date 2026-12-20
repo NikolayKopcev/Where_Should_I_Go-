@@ -79,6 +79,11 @@
 Расставь остановки и выбери время посещения. План сохраняется на этом устройстве.|Order your stops and set visit times. Your plan is saved on this device.|调整站点顺序和到访时间。行程保存在此设备上。|पड़ावों का क्रम और समय चुनें। योजना इस डिवाइस पर सहेजी जाती है।|Аялдамалар реті мен уақытын таңдаңыз. Жоспар осы құрылғыда сақталады.|Ordne die Stationen und lege Besuchszeiten fest. Der Plan wird auf diesem Gerät gespeichert.
 Выбери место или событие и нажми «В мой день». Здесь появится твой маршрут.|Choose a place or event and tap “Add to my day” to build your itinerary.|选择地点或活动并点击“加入行程”，即可在此规划路线。|जगह या कार्यक्रम चुनकर “मेरे दिन में जोड़ें” दबाएँ। आपका मार्ग यहाँ दिखेगा।|Орын не шараны таңдап, «Жоспарыма қосу» түймесін басыңыз. Бағыт осында көрсетіледі.|Wähle einen Ort oder ein Event und tippe auf „Zum Tagesplan“.
 Фотография|Photograph|照片|फ़ोटोग्राफ़|Фотосурет|Foto
+Рисунок по фото|Painting based on photograph|照片改绘|फ़ोटो पर आधारित चित्र|Фотосурет бойынша сурет|Gemälde nach Foto
+Рассмотреть иллюстрацию|View illustration|查看插画|चित्र देखें|Иллюстрацияны көру|Illustration ansehen
+Фотография и авторство|Photograph and attribution|照片与作者|फ़ोटो और श्रेय|Фотосурет пен авторлық|Foto und Urheberschaft
+Показать фотографию|Show photograph|显示照片|फ़ोटो दिखाएँ|Фотосуретті көрсету|Foto anzeigen
+Лицензия фото и рисунка ↗|Photo and painting license ↗|照片和插画许可 ↗|फ़ोटो और चित्र का लाइसेंस ↗|Фотосурет пен сурет лицензиясы ↗|Lizenz für Foto und Gemälde ↗
 Художественная иллюстрация с помощью ИИ. Детали могут отличаться.|AI-assisted artistic illustration. Details may differ.|AI 辅助艺术插画，细节可能有所不同。|एआई की सहायता से बनाई गई कलात्मक चित्रकारी। विवरण अलग हो सकते हैं।|ЖИ көмегімен жасалған көркем иллюстрация. Бөлшектері өзгеше болуы мүмкін.|KI-gestützte künstlerische Illustration. Details können abweichen.
 Источники и авторство|Sources and attribution|来源和作者|स्रोत और श्रेय|Дереккөздер мен авторлық|Quellen und Urheberschaft
 Фоторепортаж о реставрации ↗|Restoration photo report ↗|修复工程摄影报道 ↗|जीर्णोद्धार की फ़ोटो रिपोर्ट ↗|Қалпына келтіру туралы фоторепортаж ↗|Fotobericht zur Restaurierung ↗
