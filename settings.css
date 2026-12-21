@@ -283,3 +283,13 @@
 
 /* Missing monument art is a compact status, never a generic picture. */
 .monument-art-pending{font-size:.86rem;padding:.5rem .65rem;margin:0 0 .6rem;border:1px solid var(--line);border-radius:.55rem;line-height:1.4}
+
+/* Keep illustrated and pending cards in separate, independently sized grids. */
+.monument-section-group .grid{align-items:stretch}
+.monument-section-group .grid > .monument-card{align-self:stretch}
+.monument-section-group .card.monument-card .actions{margin-top:auto}
+.monument-section-pending{margin-top:1.8rem}
+.monument-section-pending .monument-art-pending{display:none}
+
+/* Show the whole painting at full card width, even for taller compositions. */
+:root[data-theme] .card.monument-card .venue-art90 .venue-art-zoom img,.card.monument-card .venue-art90 .venue-art-zoom img{aspect-ratio:auto;object-fit:contain}

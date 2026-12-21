@@ -422,7 +422,9 @@ Android-приложение. Каталог и городские дополн�
   locales.forEach(code=>language.add(new Option(languages[code],code)));
   const variant=control.querySelector('#guide-variant'), preview=control.querySelector('#guide-variant-preview');
   // Visual theme catalogue. Only an explicit selection changes the saved theme.
-  add(`Рисунок по проверенной фотографии пока не готов.|Artwork based on a verified photograph is not ready yet.|基于已核实照片的绘画尚未完成。|सत्यापित तस्वीर पर आधारित चित्र अभी तैयार नहीं है।|Тикшерелгән фотога нигезләнгән рәсем әлегә әзер түгел.|Eine Illustration nach einem geprüften Foto ist noch nicht verfügbar.
+  add(`Другие памятники|Other monuments|其他纪念碑|अन्य स्मारक|Басқа ескерткіштер|Weitere Denkmäler
+Иллюстрации для этих памятников ещё готовятся.|Illustrations for these monuments are still being prepared.|这些纪念碑的插图仍在制作中。|इन स्मारकों के चित्र अभी तैयार किए जा रहे हैं।|Бұл ескерткіштердің суреттері әлі дайындалуда.|Illustrationen für diese Denkmäler werden noch vorbereitet.
+Рисунок по проверенной фотографии пока не готов.|Artwork based on a verified photograph is not ready yet.|基于已核实照片的绘画尚未完成。|सत्यापित तस्वीर पर आधारित चित्र अभी तैयार नहीं है।|Тикшерелгән фотога нигезләнгән рәсем әлегә әзер түгел.|Eine Illustration nach einem geprüften Foto ist noch nicht verfügbar.
 Галерея оформлений|Theme gallery|主题画廊|थीम गैलरी|Безендіру галереясы|Designgalerie
 Все стили|All styles|所有主题|सभी शैलियाँ|Барлық стильдер|Alle Stile
 Выбрано|Selected|已选择|चयनित|Таңдалды|Ausgewählt

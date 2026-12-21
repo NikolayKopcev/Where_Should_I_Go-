@@ -43,6 +43,17 @@ function dated929(test){
 function hasAgenda929(p){
  return Boolean(p.programme?.length||dated929(e=>venueMatches(p,e))||window.sectionSources929?.(placeFolder(p),p.name).length);
 }
+// Keep different card heights in separate grids, without removing any place.
+function monumentSectionCards(venues){
+ const hasArt=p=>{
+  const art=window.venueArtRegistry?.[p.name]||window.venueMonumentArt?.[p.name];
+  return !!(art?.status==='approved'&&art.art&&art.originalLocal&&!art.thematic);
+ };
+ const illustrated=venues.filter(hasArt), pending=venues.filter(p=>!hasArt(p));
+ if(!illustrated.length||!pending.length)return grid(venues.map(placeCard));
+ return '<div class="monument-section-group">'+grid(illustrated.map(placeCard))+'</div>'+
+ '<section class="monument-section-group monument-section-pending"><h3 class="section-title">Другие памятники · '+pending.length+'</h3><p class="subtle">Иллюстрации для этих памятников ещё готовятся.</p>'+grid(pending.map(placeCard))+'</section>';
+}
 function folderPage(folder){
  const [id,title]=folder;
  if(id==='night'&&!adultMode())return '<a href="#sections">← Все разделы</a><p>Раздел 18+ скрыт семейным режимом.</p>';
@@ -53,7 +64,7 @@ function folderPage(folder){
  const listing=dated?'<h3>Афиша раздела</h3>'+sectionControls50()+links+'<p class="subtle">'+esc(feedNote)+'</p>'+
   (rows.length?showDays(rows):'<p>На этой неделе событий нет. <button data-section-days="30">Показать 30 дней</button></p>'):sources?links:'';
  return '<a href="#sections">← Все разделы</a><h2>'+esc(title)+'</h2>'+listing+
- (venues.length?'<h3 class="section-title">'+(dated||venues.some(p=>p.hours||p.programme?.length)?'Места и их расписание':'Места')+' · '+venues.length+'</h3>'+grid(venues.map(placeCard)):'');
+ (venues.length?'<h3 class="section-title">'+(dated||venues.some(p=>p.hours||p.programme?.length)?'Места и их расписание':'Места')+' · '+venues.length+'</h3>'+(id==='monuments'?monumentSectionCards(venues):grid(venues.map(placeCard))):'');
 }
 function venuePage(p){
  if(!allowedPlace(p))return unavailableVenue(p);

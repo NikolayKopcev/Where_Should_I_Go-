@@ -426,12 +426,21 @@ window.venueMonumentArt={
     "note": "Оригинальная фотография доступна для сравнения. Изображение может не отражать текущее состояние объекта."
   },
   "Бюст М. А. Лисавенко": {
-    "local": "venues/monument-9312f98383aad5d1-painting.webp",
-    "localSha256": "87aaa7fd42d9be8df9703236ddc351f7151f221ac1741a75210f1b2442418da3",
-    "thematic": true,
-    "credit": "Тематическая иллюстрация с помощью ИИ · не изображение памятника",
-    "source": "https://ru.wikipedia.org/wiki/Список_памятников_Барнаула",
-    "artAlt": "Тематическая иллюстрация: Бюст М. А. Лисавенко"
+    "status": "approved",
+    "art": "venues/monument-9312f98383aad5d1-painting.webp",
+    "artSha256": "abfec905e6490e6be592a7ef97c857cf9389f6db2600f4b27d0a8fba98a7bf32",
+    "originalLocal": "venues/monument-9312f98383aad5d1-original.webp",
+    "originalSha256": "b955d2ac41cdac4b8edb3b0f7bc66b2eafaa925237c6e02bbbb35f3e94eb353c",
+    "author": "SAKRI",
+    "credit": "SAKRI · CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%8E%D1%81%D1%82_%D0%B0%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D0%B8%D0%BA%D0%B0_%D0%9C._%D0%90._%D0%9B%D0%B8%D1%81%D0%B0%D0%B2%D0%B5%D0%BD%D0%BA%D0%BE%2C_%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D0%B0%D1%80%D0%BC%D0%B5%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%2C_98%2C_%D0%91%D0%B0%D1%80%D0%BD%D0%B0%D1%83%D0%BB%2C_%D0%90%D0%BB%D1%82%D0%B0%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D1%80%D0%B0%D0%B9.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/%D0%91%D1%8E%D1%81%D1%82_%D0%B0%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D0%B8%D0%BA%D0%B0_%D0%9C._%D0%90._%D0%9B%D0%B8%D1%81%D0%B0%D0%B2%D0%B5%D0%BD%D0%BA%D0%BE%2C_%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D0%B0%D1%80%D0%BC%D0%B5%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%2C_98%2C_%D0%91%D0%B0%D1%80%D0%BD%D0%B0%D1%83%D0%BB%2C_%D0%90%D0%BB%D1%82%D0%B0%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D1%80%D0%B0%D0%B9.jpg",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artAlt": "Бюст М. А. Лисавенко — художественная иллюстрация по фото",
+    "artCredit": "Гид «Куда сегодня?» · рисунок с помощью ИИ по фотографии SAKRI",
+    "changes": "Художественная переработка фотографии. Сохранены характерные формы бюста и постамента; рекламные вывески не включены. Окружение, надписи и освещение могут отличаться. Рисунок распространяется на условиях лицензии исходного фото.",
+    "note": "Оригинальная фотография доступна для сравнения. Изображение может не отражать текущее состояние объекта."
   },
   "Бюст Е. М. Мамонтова": {
     "status": "approved",
@@ -451,12 +460,21 @@ window.venueMonumentArt={
     "note": "Оригинальная фотография доступна для сравнения; изображение может не отражать текущее состояние объекта."
   },
   "Бюст П. А. Плотникова": {
-    "local": "venues/monument-e8a855011d662955-painting.webp",
-    "localSha256": "149f5609e5af1708aded7162e131d61c9a75cdfdbb53607a23db66511ab25f21",
-    "thematic": true,
-    "credit": "Тематическая иллюстрация с помощью ИИ · не изображение памятника",
-    "source": "https://ru.wikipedia.org/wiki/Список_памятников_Барнаула",
-    "artAlt": "Тематическая иллюстрация: Бюст П. А. Плотникова"
+    "status": "approved",
+    "art": "venues/monument-e8a855011d662955-painting.webp",
+    "artSha256": "bd37fe60839a37ab1581d6db315f9fad29ebf543bf51446c16276d5e3dd780e7",
+    "originalLocal": "venues/monument-e8a855011d662955-original.webp",
+    "originalSha256": "785b11fd86a75e1dae7f5681b32e584ac97d33ade215dc65bb6170e37f6534b1",
+    "author": "SAKRI",
+    "credit": "SAKRI · CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%8E%D1%81%D1%82_%D0%B4%D0%B2%D0%B0%D0%B6%D0%B4%D1%8B_%D0%93%D0%B5%D1%80%D0%BE%D1%8F_%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%A1%D0%BE%D1%8E%D0%B7%D0%B0_%D0%9F._%D0%90._%D0%9F%D0%BB%D0%BE%D1%82%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%B0%2C_%D1%81%D0%BA%D0%B2%D0%B5%D1%80_%D0%BD%D0%B0_%D0%BF%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D0%B8_%D0%A1%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D1%8B%2C_%D0%91%D0%B0%D1%80%D0%BD%D0%B0%D1%83%D0%BB.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fa/%D0%91%D1%8E%D1%81%D1%82_%D0%B4%D0%B2%D0%B0%D0%B6%D0%B4%D1%8B_%D0%93%D0%B5%D1%80%D0%BE%D1%8F_%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%A1%D0%BE%D1%8E%D0%B7%D0%B0_%D0%9F._%D0%90._%D0%9F%D0%BB%D0%BE%D1%82%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%B0%2C_%D1%81%D0%BA%D0%B2%D0%B5%D1%80_%D0%BD%D0%B0_%D0%BF%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D0%B8_%D0%A1%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D1%8B%2C_%D0%91%D0%B0%D1%80%D0%BD%D0%B0%D1%83%D0%BB.jpg",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artAlt": "Бюст П. А. Плотникова — художественная иллюстрация по фото",
+    "artCredit": "Гид «Куда сегодня?» · рисунок с помощью ИИ по фотографии SAKRI",
+    "changes": "Художественная переработка фотографии. Сохранены характерные формы бюста и постамента; рекламные вывески не включены. Окружение, надписи и освещение могут отличаться. Рисунок распространяется на условиях лицензии исходного фото.",
+    "note": "Оригинальная фотография доступна для сравнения. Изображение может не отражать текущее состояние объекта."
   },
   "Бюст И. В. Присягина": {
     "local": "venues/monument-00edde565b62b3c9-painting.webp",
@@ -467,12 +485,21 @@ window.venueMonumentArt={
     "artAlt": "Тематическая иллюстрация: Бюст И. В. Присягина"
   },
   "Бюст В. Е. Смирнова": {
-    "local": "venues/monument-25e6748c185bedb4-painting.webp",
-    "localSha256": "03b4fc98a7ee4293b617820633e6f9d4be96a05ecd84f822f8e1bbd2369de81a",
-    "thematic": true,
-    "credit": "Тематическая иллюстрация с помощью ИИ · не изображение памятника",
-    "source": "https://new.barnaul.org/committee_information/komitet-po-kulture-goroda-barnaula/obekty-kulturnogo-naslediya/perechen-pamyatnikov-i-pamyatnykh-znakov-posvyashchennykh-sobytiyam-velikoy-otechestvennoy-voyny-ras.html",
-    "artAlt": "Тематическая иллюстрация: Бюст В. Е. Смирнова"
+    "status": "approved",
+    "art": "venues/monument-25e6748c185bedb4-painting.webp",
+    "artSha256": "bca42878c014f600a14ec7f1fca5958e842c0f586d4bb2e6d7807caeeba56c48",
+    "originalLocal": "venues/monument-25e6748c185bedb4-original.webp",
+    "originalSha256": "eb11e0903daf663b526bd94ab2e92944e2be5155b871b04bad740328af263f33",
+    "author": "Albino76",
+    "credit": "Albino76 · CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B0%D1%80%D0%BD%D1%83%D0%BB%2C_%D0%B1%D1%8E%D1%81%D1%82_%D0%A1%D0%BC%D0%B8%D1%80%D0%BD%D0%BE%D0%B2%D0%B0.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6a/%D0%91%D0%B0%D1%80%D0%BD%D1%83%D0%BB%2C_%D0%B1%D1%8E%D1%81%D1%82_%D0%A1%D0%BC%D0%B8%D1%80%D0%BD%D0%BE%D0%B2%D0%B0.jpg",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artAlt": "Бюст В. Е. Смирнова — художественная иллюстрация по фото",
+    "artCredit": "Гид «Куда сегодня?» · рисунок с помощью ИИ по фотографии Albino76",
+    "changes": "Художественная переработка фотографии. Сохранены характерные формы бюста и постамента; рекламные вывески не включены. Окружение, надписи и освещение могут отличаться. Рисунок распространяется на условиях лицензии исходного фото.",
+    "note": "Оригинальная фотография доступна для сравнения. Изображение может не отражать текущее состояние объекта."
   },
   "Бюст К. Д. Фролова у техникума": {
     "local": "venues/monument-f051d90075cce15d-painting.webp",
@@ -599,12 +626,21 @@ window.venueMonumentArt={
     "artAlt": "Тематическая иллюстрация: Бюст И. В. Панфилова"
   },
   "Бюст А. М. Матросова": {
-    "local": "venues/monument-f94aafe229de4992-painting.webp",
-    "localSha256": "67343b310a8b441f291396a59c59740d017d8ff2b80a5666d163381aa6fb0ce9",
-    "thematic": true,
-    "credit": "Тематическая иллюстрация с помощью ИИ · не изображение памятника",
-    "source": "https://new.barnaul.org/committee_information/komitet-po-kulture-goroda-barnaula/obekty-kulturnogo-naslediya/perechen-pamyatnikov-i-pamyatnykh-znakov-posvyashchennykh-sobytiyam-velikoy-otechestvennoy-voyny-ras.html",
-    "artAlt": "Тематическая иллюстрация: Бюст А. М. Матросова"
+    "status": "approved",
+    "art": "venues/monument-f94aafe229de4992-painting.webp",
+    "artSha256": "61d86aae24ae30b7be69f607276920b49f7472c5b234fa9836ae260f344e7713",
+    "originalLocal": "venues/monument-f94aafe229de4992-original.webp",
+    "originalSha256": "feced3e3fa2be5b7d1ac1525a46df7db34cc0e9be04bc224337c7ecff510d59b",
+    "author": "SAKRI",
+    "credit": "SAKRI · CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%8E%D1%81%D1%82_%D0%93%D0%B5%D1%80%D0%BE%D1%8F_%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%A1%D0%BE%D1%8E%D0%B7%D0%B0_%D0%90._%D0%9C%2C_%D0%9C%D0%B0%D1%82%D1%80%D0%BE%D1%81%D0%BE%D0%B2%D0%B0%2C_%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D0%B0%D1%80%D0%BC%D0%B5%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%2C_133%2C_%D0%91%D0%B0%D1%80%D0%BD%D0%B0%D1%83%D0%BB%2C_%D0%90%D0%BB%D1%82%D0%B0%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D1%80%D0%B0%D0%B9.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a2/%D0%91%D1%8E%D1%81%D1%82_%D0%93%D0%B5%D1%80%D0%BE%D1%8F_%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%A1%D0%BE%D1%8E%D0%B7%D0%B0_%D0%90._%D0%9C%2C_%D0%9C%D0%B0%D1%82%D1%80%D0%BE%D1%81%D0%BE%D0%B2%D0%B0%2C_%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D0%B0%D1%80%D0%BC%D0%B5%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%2C_133%2C_%D0%91%D0%B0%D1%80%D0%BD%D0%B0%D1%83%D0%BB%2C_%D0%90%D0%BB%D1%82%D0%B0%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D1%80%D0%B0%D0%B9.jpg",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artAlt": "Бюст А. М. Матросова — художественная иллюстрация по фото",
+    "artCredit": "Гид «Куда сегодня?» · рисунок с помощью ИИ по фотографии SAKRI",
+    "changes": "Художественная переработка фотографии. Сохранены характерные формы бюста и постамента; рекламные вывески не включены. Окружение, надписи и освещение могут отличаться. Рисунок распространяется на условиях лицензии исходного фото.",
+    "note": "Оригинальная фотография доступна для сравнения. Изображение может не отражать текущее состояние объекта."
   },
   "Стела «Город трудовой доблести»": {
     "local": "venues/monument-e9a96f430eaec8cc-painting.webp",
