@@ -291,12 +291,21 @@
 ]; const seen=new Set(window.places.map(p=>p.name)); for(const p of entries)if(!seen.has(p.name)){window.places.push(p);seen.add(p.name);} })();
 window.venueMonumentArt={
   "Памятник Н. М. Ядринцеву": {
-    "local": "venues/monument-54e729248b628d47-painting.webp",
-    "localSha256": "79dc289abe290dc7b8463264a2609d05394a2f228dbf827dcffefc7a9c2ae75c",
-    "thematic": true,
-    "credit": "Тематическая иллюстрация с помощью ИИ · не изображение памятника",
-    "source": "https://barnaul.press/news/sreda-barnaula-pamyatniki-nagornogo-parka.html",
-    "artAlt": "Тематическая иллюстрация: Памятник Н. М. Ядринцеву"
+    "status": "approved",
+    "art": "venues/monument-54e729248b628d47-painting.webp",
+    "artSha256": "8705f7ebafb1165bc45d8a45020a6cb23a93f6fbf341549ef9f2cf809bbe0a19",
+    "originalLocal": "venues/monument-54e729248b628d47-original.webp",
+    "originalSha256": "66118b66835048efc852e8609a133f3ba9076984d5e85a57bdc255d26bf1c58c",
+    "author": "Ludvig14",
+    "credit": "Ludvig14 · CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Barnaul_NagornyPark_012_8716.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/Barnaul_NagornyPark_012_8716.jpg",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artAlt": "Памятник Н. М. Ядринцеву — художественная иллюстрация по фото",
+    "artCredit": "Гид «Куда сегодня?» · рисунок с помощью ИИ по фотографии Ludvig14",
+    "changes": "Художественная переработка фотографии; сохранены узнаваемые формы памятника и постамента, коммерческие вывески не включены. Детали, окружение и освещение могут отличаться. Рисунок распространяется на условиях указанной лицензии.",
+    "note": "Оригинальная фотография доступна для сравнения; изображение может не отражать текущее состояние объекта."
   },
   "Памятник В. К. Штильке": {
     "local": "venues/monument-3a5b09e6173ad275-painting.webp",
@@ -323,12 +332,21 @@ window.venueMonumentArt={
     "artAlt": "Тематическая иллюстрация: Памятник Ф. В. Геблеру"
   },
   "Памятник В. И. Ленину на площади Советов": {
-    "local": "venues/monument-aa44c4b2767396fc-painting.webp",
-    "localSha256": "40df2a775b09094522d2b80e53c80e09049290e0a2742e616826f21d73429347",
-    "thematic": true,
-    "credit": "Тематическая иллюстрация с помощью ИИ · не изображение памятника",
-    "source": "https://ru.wikipedia.org/wiki/Список_памятников_Барнаула",
-    "artAlt": "Тематическая иллюстрация: Памятник В. И. Ленину на площади Советов"
+    "status": "approved",
+    "art": "venues/monument-aa44c4b2767396fc-painting.webp",
+    "artSha256": "cfcd4bd998428d4782a8da1367ac4cd3c850215c27d55cc469d6c2ffe45b9d88",
+    "originalLocal": "venues/monument-aa44c4b2767396fc-original.webp",
+    "originalSha256": "e73d3e589e9f45dd5a235318fc8e6f47f0857b631935fb55aa2bcba69b0b4478",
+    "author": "Ondřej Žváček",
+    "credit": "Ondřej Žváček · CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lenin_v_Barnaulu.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/Lenin_v_Barnaulu.jpg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "artLicense": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "artAlt": "Памятник В. И. Ленину на площади Советов — художественная иллюстрация по фото",
+    "artCredit": "Гид «Куда сегодня?» · рисунок с помощью ИИ по фотографии Ondřej Žváček",
+    "changes": "Художественная переработка фотографии; сохранены узнаваемые формы памятника и постамента, коммерческие вывески не включены. Детали, окружение и освещение могут отличаться. Рисунок распространяется на условиях указанной лицензии.",
+    "note": "Оригинальная фотография доступна для сравнения; изображение может не отражать текущее состояние объекта."
   },
   "Памятник В. И. Ленину на улице Анатолия": {
     "local": "venues/monument-f8e6154c0b355c7c-painting.webp",
@@ -347,12 +365,21 @@ window.venueMonumentArt={
     "artAlt": "Тематическая иллюстрация: Памятник целиннику"
   },
   "Бюст Киры Баева": {
-    "local": "venues/monument-8716412338598dc3-painting.webp",
-    "localSha256": "f3e1d8b2877ca3bb78179ab8fa234d03b728e2ad95e09bba2de12609a190e334",
-    "thematic": true,
-    "credit": "Тематическая иллюстрация с помощью ИИ · не изображение памятника",
-    "source": "https://www.amic.ru/news/pamyatniki-monumentalnogo-iskusstva-barnaula-spisok-84143",
-    "artAlt": "Тематическая иллюстрация: Бюст Киры Баева"
+    "status": "approved",
+    "art": "venues/monument-8716412338598dc3-painting.webp",
+    "artSha256": "38ebcbf7ee72e782aee07c47b530328a3a4fad7a0208dd9c0d39111f263698a3",
+    "originalLocal": "venues/monument-8716412338598dc3-original.webp",
+    "originalSha256": "85f960c4c1e7640f3e4e0f4216f96cad99895705ec56fbe77f9d6109b664b525",
+    "author": "Albino76",
+    "credit": "Albino76 · CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B8%D1%80%D0%B0_%D0%91%D0%B0%D0%B5%D0%B2.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/%D0%9A%D0%B8%D1%80%D0%B0_%D0%91%D0%B0%D0%B5%D0%B2.jpg",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artAlt": "Бюст Киры Баева — художественная иллюстрация по фото",
+    "artCredit": "Гид «Куда сегодня?» · рисунок с помощью ИИ по фотографии Albino76",
+    "changes": "Художественная переработка фотографии; сохранены узнаваемые формы памятника и постамента, коммерческие вывески не включены. Детали, окружение и освещение могут отличаться. Рисунок распространяется на условиях указанной лицензии.",
+    "note": "Оригинальная фотография доступна для сравнения; изображение может не отражать текущее состояние объекта."
   },
   "Памятный знак Ф. Э. Дзержинскому": {
     "local": "venues/monument-d8f1844630113fe5-painting.webp",
@@ -371,12 +398,21 @@ window.venueMonumentArt={
     "artAlt": "Тематическая иллюстрация: Бюст М. А. Лисавенко"
   },
   "Бюст Е. М. Мамонтова": {
-    "local": "venues/monument-f2a063b19681a4b8-painting.webp",
-    "localSha256": "ac65c9a1621e2f9aad3af1fd2fefda87da8cf57c9828a4323afe3d19477e445f",
-    "thematic": true,
-    "credit": "Тематическая иллюстрация с помощью ИИ · не изображение памятника",
-    "source": "https://new.barnaul.org/committee_information/komitet-po-kulture-goroda-barnaula/obekty-kulturnogo-naslediya/perechen-obektov-kulturnogo-naslediya-pamyatnikov-istorii-i-kultury-raspolozhennykh-na-territorii-go.html",
-    "artAlt": "Тематическая иллюстрация: Бюст Е. М. Мамонтова"
+    "status": "approved",
+    "art": "venues/monument-f2a063b19681a4b8-painting.webp",
+    "artSha256": "5089ea9bb8808e9a5c473be2c91e7711cb38bd8e396051ce84455a6a98c1ddf4",
+    "originalLocal": "venues/monument-f2a063b19681a4b8-original.webp",
+    "originalSha256": "5cf9121f0fd57fdce1c9489b7871948a2193b803387e469c622cfc40347a618d",
+    "author": "Wulfson (предполагаемый автор по Wikimedia Commons)",
+    "credit": "Wulfson (предполагаемый автор по Wikimedia Commons) · CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Barnaul_-_Mamontov.JPG",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/Barnaul_-_Mamontov.JPG",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "artLicense": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "artAlt": "Бюст Е. М. Мамонтова — художественная иллюстрация по фото",
+    "artCredit": "Гид «Куда сегодня?» · рисунок с помощью ИИ по фотографии Wulfson (предполагаемый автор по Wikimedia Commons)",
+    "changes": "Художественная переработка фотографии; сохранены узнаваемые формы памятника и постамента, коммерческие вывески не включены. Детали, окружение и освещение могут отличаться. Рисунок распространяется на условиях указанной лицензии.",
+    "note": "Оригинальная фотография доступна для сравнения; изображение может не отражать текущее состояние объекта."
   },
   "Бюст П. А. Плотникова": {
     "local": "venues/monument-e8a855011d662955-painting.webp",
@@ -427,12 +463,21 @@ window.venueMonumentArt={
     "artAlt": "Тематическая иллюстрация: Сквер павших борцов за социализм"
   },
   "Памятный обелиск в Нагорном парке": {
-    "local": "venues/monument-035a226e135d660a-painting.webp",
-    "localSha256": "0ece542d59213bd84ef5c78f9acf2ab68ad2950cf2ab311057d62599eb598fc8",
-    "thematic": true,
-    "credit": "Тематическая иллюстрация с помощью ИИ · не изображение памятника",
-    "source": "https://barnaul.press/news/sreda-barnaula-pamyatniki-nagornogo-parka.html",
-    "artAlt": "Тематическая иллюстрация: Памятный обелиск в Нагорном парке"
+    "status": "approved",
+    "art": "venues/monument-035a226e135d660a-painting.webp",
+    "artSha256": "ee077e368166e279662501a4cfccf047ca36694ddffb21530a0f686e89167555",
+    "originalLocal": "venues/monument-035a226e135d660a-original.webp",
+    "originalSha256": "b5897d7c36ee1f8a6131110be70d8cb0e227426665bdb2843f0a941fc64c1fa1",
+    "author": "Илья",
+    "credit": "Илья · CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B8%D0%BA_%D0%B2_%D0%BD%D0%B0%D0%B3%D0%BE%D1%80%D0%BD%D0%BE%D0%BC_%D0%BF%D0%B0%D1%80%D0%BA%D0%B5_-_%D0%91%D0%B0%D1%80%D0%BD%D0%B0%D1%83%D0%BB.JPG",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d1/%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B8%D0%BA_%D0%B2_%D0%BD%D0%B0%D0%B3%D0%BE%D1%80%D0%BD%D0%BE%D0%BC_%D0%BF%D0%B0%D1%80%D0%BA%D0%B5_-_%D0%91%D0%B0%D1%80%D0%BD%D0%B0%D1%83%D0%BB.JPG",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "artLicense": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "artAlt": "Памятный обелиск в Нагорном парке — художественная иллюстрация по фото",
+    "artCredit": "Гид «Куда сегодня?» · рисунок с помощью ИИ по фотографии Илья",
+    "changes": "Художественная переработка фотографии; сохранены узнаваемые формы памятника и постамента, коммерческие вывески не включены. Детали, окружение и освещение могут отличаться. Рисунок распространяется на условиях указанной лицензии.",
+    "note": "Оригинальная фотография доступна для сравнения; изображение может не отражать текущее состояние объекта."
   },
   "Самолёт Л-39 на Взлётной": {
     "local": "venues/monument-e28a492a96281ef2-painting.webp",
@@ -475,12 +520,21 @@ window.venueMonumentArt={
     "artAlt": "Тематическая иллюстрация: Памятник жертвам политических репрессий"
   },
   "Нулевой километр": {
-    "local": "venues/monument-131a5bb44d9e7ba9-painting.webp",
-    "localSha256": "94921e205954bb0ceec1c8b3fa9d779970b6674e18603ca9799c7785c93d3ccf",
-    "thematic": true,
-    "credit": "Тематическая иллюстрация с помощью ИИ · не изображение памятника",
-    "source": "https://ru.wikipedia.org/wiki/Список_памятников_Барнаула",
-    "artAlt": "Тематическая иллюстрация: Нулевой километр"
+    "status": "approved",
+    "art": "venues/monument-131a5bb44d9e7ba9-painting.webp",
+    "artSha256": "452b7547127dbc1677f324bc3efe1b71cc4c2da3ec1cc281ef2bff374a0e8841",
+    "originalLocal": "venues/monument-131a5bb44d9e7ba9-original.webp",
+    "originalSha256": "8a9b6e36d5a1861a2b2ed384553faf5bfa972cc9beb984e26f18f2080eea6ec5",
+    "author": "Kraulinn",
+    "credit": "Kraulinn · CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kilometre_Zero_Barnaul.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Kilometre_Zero_Barnaul.jpg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "artLicense": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "artAlt": "Нулевой километр — художественная иллюстрация по фото",
+    "artCredit": "Гид «Куда сегодня?» · рисунок с помощью ИИ по фотографии Kraulinn",
+    "changes": "Художественная переработка фотографии; сохранены узнаваемые формы памятника и постамента, коммерческие вывески не включены. Детали, окружение и освещение могут отличаться. Рисунок распространяется на условиях указанной лицензии.",
+    "note": "Оригинальная фотография доступна для сравнения; изображение может не отражать текущее состояние объекта."
   },
   "Бюст И. В. Панфилова": {
     "local": "venues/monument-369de6d789a3def5-painting.webp",
@@ -507,20 +561,38 @@ window.venueMonumentArt={
     "artAlt": "Тематическая иллюстрация: Стела «Город трудовой доблести»"
   },
   "Колыванская ваза к 250-летию Барнаула": {
-    "local": "venues/monument-e2a95709e4b54a2d-painting.webp",
-    "localSha256": "1014131eeea2848cee9091e062175b55099084ae6a13f6e81b62860423ddbdcc",
-    "thematic": true,
-    "credit": "Тематическая иллюстрация с помощью ИИ · не изображение памятника",
-    "source": "https://barnaul.press/news/sreda-barnaula-kolyvanskie-vazy.html",
-    "artAlt": "Тематическая иллюстрация: Колыванская ваза к 250-летию Барнаула"
+    "status": "approved",
+    "art": "venues/monument-e2a95709e4b54a2d-painting.webp",
+    "artSha256": "ab13464557fbeefc8cc23a29da8048d647be8408550aba057457514363a0fc6a",
+    "originalLocal": "venues/monument-e2a95709e4b54a2d-original.webp",
+    "originalSha256": "167e30480eb79ddbee096f39f87b4d26b5af71615291f8e5b42aa03f4bfb0886",
+    "author": "Николай Даренский",
+    "credit": "Николай Даренский · CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BB%D1%8B%D0%B2%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%B2%D0%B0%D0%B7%D0%B0_%D0%B2_%D1%87%D0%B5%D1%81%D1%82%D1%8C_250-%D0%BB%D0%B5%D1%82%D0%B8%D1%8F_%D0%B3._%D0%91%D0%B0%D1%80%D0%BD%D0%B0%D1%83%D0%BB%D0%B0%2C_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0%2C_7-11%2C_%D0%91%D0%B0%D1%80%D0%BD%D0%B0%D1%83%D0%BB%2C_%D0%90%D0%BB%D1%82%D0%B0%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D1%80%D0%B0%D0%B9.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a3/%D0%9A%D0%BE%D0%BB%D1%8B%D0%B2%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%B2%D0%B0%D0%B7%D0%B0_%D0%B2_%D1%87%D0%B5%D1%81%D1%82%D1%8C_250-%D0%BB%D0%B5%D1%82%D0%B8%D1%8F_%D0%B3._%D0%91%D0%B0%D1%80%D0%BD%D0%B0%D1%83%D0%BB%D0%B0%2C_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0%2C_7-11%2C_%D0%91%D0%B0%D1%80%D0%BD%D0%B0%D1%83%D0%BB%2C_%D0%90%D0%BB%D1%82%D0%B0%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D1%80%D0%B0%D0%B9.jpg",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artAlt": "Колыванская ваза к 250-летию Барнаула — художественная иллюстрация по фото",
+    "artCredit": "Гид «Куда сегодня?» · рисунок с помощью ИИ по фотографии Николай Даренский",
+    "changes": "Художественная переработка фотографии; сохранены узнаваемые формы памятника и постамента, коммерческие вывески не включены. Детали, окружение и освещение могут отличаться. Рисунок распространяется на условиях указанной лицензии.",
+    "note": "Оригинальная фотография доступна для сравнения; изображение может не отражать текущее состояние объекта."
   },
   "Колыванская ваза к 50-летию Алтайского края": {
-    "local": "venues/monument-6fe2c9066812c14c-painting.webp",
-    "localSha256": "5fd395fad1859113c4c21b4597f60908d61e8394a704fec6af037cc90425f8e0",
-    "thematic": true,
-    "credit": "Тематическая иллюстрация с помощью ИИ · не изображение памятника",
-    "source": "https://new.barnaul.org/committee_information/komitet-po-kulture-goroda-barnaula/obekty-kulturnogo-naslediya/perechen-obektov-kulturnogo-naslediya-pamyatnikov-istorii-i-kultury-raspolozhennykh-na-territorii-go.html",
-    "artAlt": "Тематическая иллюстрация: Колыванская ваза к 50-летию Алтайского края"
+    "status": "approved",
+    "art": "venues/monument-6fe2c9066812c14c-painting.webp",
+    "artSha256": "de6af03259eb4f995677bdef8a4a50f6ee99d86da5f26399dad52420c1546dd7",
+    "originalLocal": "venues/monument-6fe2c9066812c14c-original.webp",
+    "originalSha256": "6492d139426ffb48360eefffd109ebfd716980e54e4fdb751cd853da6bdc8c9b",
+    "author": "Николай Даренский",
+    "credit": "Николай Даренский · CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BB%D1%8B%D0%B2%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%B2%D0%B0%D0%B7%D0%B0_%D0%B2_%D1%87%D0%B5%D1%81%D1%82%D1%8C_50-%D0%BB%D0%B5%D1%82%D0%B8%D1%8F_%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_%D0%90%D0%BB%D1%82%D0%B0%D0%B9%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BA%D1%80%D0%B0%D1%8F_-_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0%2C_11-17%2C_%D0%91%D0%B0%D1%80%D0%BD%D0%B0%D1%83%D0%BB%2C_%D0%90%D0%BB%D1%82%D0%B0%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D1%80%D0%B0%D0%B9.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/%D0%9A%D0%BE%D0%BB%D1%8B%D0%B2%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%B2%D0%B0%D0%B7%D0%B0_%D0%B2_%D1%87%D0%B5%D1%81%D1%82%D1%8C_50-%D0%BB%D0%B5%D1%82%D0%B8%D1%8F_%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_%D0%90%D0%BB%D1%82%D0%B0%D0%B9%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BA%D1%80%D0%B0%D1%8F_-_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0%2C_11-17%2C_%D0%91%D0%B0%D1%80%D0%BD%D0%B0%D1%83%D0%BB%2C_%D0%90%D0%BB%D1%82%D0%B0%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D1%80%D0%B0%D0%B9.jpg",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artAlt": "Колыванская ваза к 50-летию Алтайского края — художественная иллюстрация по фото",
+    "artCredit": "Гид «Куда сегодня?» · рисунок с помощью ИИ по фотографии Николай Даренский",
+    "changes": "Художественная переработка фотографии; сохранены узнаваемые формы памятника и постамента, коммерческие вывески не включены. Детали, окружение и освещение могут отличаться. Рисунок распространяется на условиях указанной лицензии.",
+    "note": "Оригинальная фотография доступна для сравнения; изображение может не отражать текущее состояние объекта."
   },
   "Памятник В. М. Шукшину": {
     "local": "venues/monument-6acaa599edc5acab-painting.webp",
@@ -531,12 +603,21 @@ window.venueMonumentArt={
     "artAlt": "Тематическая иллюстрация: Памятник В. М. Шукшину"
   },
   "Мемориал Славы": {
-    "local": "venues/monument-c9c33293ea2136e0-painting.webp",
-    "localSha256": "6a6f41092fb01f1513df0fe965b40652208285a30b7d156268f2ee04ce4f3ebb",
-    "thematic": true,
-    "credit": "Тематическая иллюстрация с помощью ИИ · не изображение памятника",
-    "source": "https://visitaltai.info/where_visit/objects/monuments/memorial-slavy/",
-    "artAlt": "Тематическая иллюстрация: Мемориал Славы"
+    "status": "approved",
+    "art": "venues/monument-c9c33293ea2136e0-painting.webp",
+    "artSha256": "f33cb56531e93b457056fc9e869280633aacddfd8fdc3ff547532112119dc83e",
+    "originalLocal": "venues/monument-c9c33293ea2136e0-original.webp",
+    "originalSha256": "f3de6bcf6ba8360f2c3e4d7d5275c72e61cb474b75c97745b4b4e2a002940878",
+    "author": "Wulfson (предполагаемый автор по Wikimedia Commons)",
+    "credit": "Wulfson (предполагаемый автор по Wikimedia Commons) · CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Barnaul_-_Monument.JPG",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/99/Barnaul_-_Monument.JPG",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "artLicense": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "artAlt": "Мемориал Славы — художественная иллюстрация по фото",
+    "artCredit": "Гид «Куда сегодня?» · рисунок с помощью ИИ по фотографии Wulfson (предполагаемый автор по Wikimedia Commons)",
+    "changes": "Художественная переработка фотографии; сохранены узнаваемые формы памятника и постамента, коммерческие вывески не включены. Детали, окружение и освещение могут отличаться. Рисунок распространяется на условиях указанной лицензии.",
+    "note": "Оригинальная фотография доступна для сравнения; изображение может не отражать текущее состояние объекта."
   },
   "Памятник переселенцам на Алтай": {
     "local": "venues/monument-ad687d3cf638d857-painting.webp",
@@ -565,7 +646,7 @@ window.venueMonumentArt={
   "Танк Т-34-85": {
     "status": "approved",
     "art": "venues/monument-bffae5154f4c6f17-painting.webp",
-    "artSha256": "c9eb274a756cc17c12949350b089ca7e54ad2742c80886979d8db39177be86f6",
+    "artSha256": "89014fdf6fd7aef0e83ba62f9ad4249ae8dbd29852ed75b4ca5e57957b110150",
     "originalLocal": "venues/monument-bffae5154f4c6f17-original.webp",
     "originalSha256": "e81f0c21bbf50de1edbf98c55c1ad661270c3e887a1eb5aba25ae80897da5a6b",
     "author": "Wulfson (предполагаемый автор по Wikimedia Commons)",
@@ -576,7 +657,7 @@ window.venueMonumentArt={
     "artLicense": "https://creativecommons.org/licenses/by-sa/3.0/",
     "artAlt": "Танк Т-34-85 — художественная иллюстрация по фото",
     "artCredit": "Гид «Куда сегодня?» · рисунок с помощью ИИ по фотографии Wulfson (предполагаемый автор по Wikimedia Commons)",
-    "changes": "Художественная переработка фотографии; детали, освещение и окружение могут отличаться. Рисунок распространяется на условиях указанной лицензии.",
+    "changes": "Художественная переработка фотографии; детали, освещение и окружение могут отличаться. Рисунок распространяется на условиях указанной лицензии. С рисунка удалены коммерческие вывески и рекламные щиты; исходное фото сохранено без ретуширования.",
     "note": "Оригинальная фотография доступна для сравнения; изображение может не отражать текущее состояние объекта."
   },
   "Самолёт Як-28": {
@@ -616,7 +697,7 @@ window.venueMonumentArt={
   "Памятный знак «Якорь»": {
     "status": "approved",
     "art": "venues/monument-f7ef1e3dbef39234-painting.webp",
-    "artSha256": "2cf4932af23e358ee143cc087b1e421daa81b8af2240fd5a3b52f3a11ede208a",
+    "artSha256": "116d9a6446fb9b414f10f432ba9401e29ac431d6b4a1e545ff1e9e09c2c64495",
     "originalLocal": "venues/monument-f7ef1e3dbef39234-original.webp",
     "originalSha256": "8c13418d213a618d5087058062829933272a86f18a5fa2f92a7fc22fd2ebb052",
     "author": "Николай Даренский",
@@ -627,7 +708,7 @@ window.venueMonumentArt={
     "artLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
     "artAlt": "Памятный знак «Якорь» — художественная иллюстрация по фото",
     "artCredit": "Гид «Куда сегодня?» · рисунок с помощью ИИ по фотографии Николай Даренский",
-    "changes": "Художественная переработка фотографии; детали, освещение и окружение могут отличаться. Рисунок распространяется на условиях указанной лицензии.",
+    "changes": "Художественная переработка фотографии; детали, освещение и окружение могут отличаться. Рисунок распространяется на условиях указанной лицензии. С рисунка удалены коммерческие вывески и рекламные щиты; исходное фото сохранено без ретуширования.",
     "note": "Оригинальная фотография доступна для сравнения; изображение может не отражать текущее состояние объекта."
   }
 };
