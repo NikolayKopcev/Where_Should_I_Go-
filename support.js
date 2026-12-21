@@ -14,14 +14,14 @@
  const gallery=dialog('art928','Барнаул в рисунках',
   '<img alt=""><div class="choice928"><button type="button">Рисунок</button><button type="button">Фотография</button></div><p></p><a rel="noopener noreferrer" target="_blank">Источник фотографии</a> · <a rel="noopener noreferrer" target="_blank">Лицензия</a>');
  function view(name,photo){
-  const im=window.venueArtRegistry?.[name]||window.venueHousePaintings?.[name]||window.venueHouseIllustrations?.[name];
+  const im=window.venueArtRegistry?.[name]||window.venueHousePaintings?.[name]||window.venueHouseIllustrations?.[name]||window.venueMonumentArt?.[name];
   if(!im||(im.status!=='approved'&&!im.local))return;
   if(!im.originalLocal)photo=false;
   $(gallery,'h2').textContent=name;
   const src=photo?im.originalLocal:(im.art||im.local);
   const img=$(gallery,'img');img.alt=im.artAlt||name;img.src=window.offlineFiles?.[src]||src;
   $(gallery,'p').textContent=im.originalLocal?(photo?'Фотограф · '+im.author:im.artCredit)+'. '+(photo?im.note:im.changes):im.credit;
-  const links=gallery.querySelectorAll('a');links[0].href=im.source;links[1].href=im.license||im.reference||im.source;links[1].textContent=im.license?'Лицензия':'Фоторепортаж о реставрации';
+  const links=gallery.querySelectorAll('a');links[0].href=im.source;links[0].textContent=im.thematic?'Исторический источник':'Источник фотографии';links[1].hidden=!!im.thematic;links[1].href=im.license||im.reference||im.source;links[1].textContent=im.license?'Лицензия':'Фоторепортаж о реставрации';
   gallery.querySelectorAll('.choice928 button').forEach((b,i)=>{
    b.hidden=!!i&&!im.originalLocal;b.setAttribute('aria-pressed',String(!!i===photo));b.onclick=()=>view(name,!!i);
   });
