@@ -211,10 +211,10 @@
     "name": "Памятник жертвам политических репрессий",
     "category": "Памятник",
     "address": "площадь Свободы",
-    "url": "https://ru.wikipedia.org/wiki/Список_памятников_Барнаула",
+    "url": "https://visitaltai.info/where_visit/objects/monuments/pamyatnik-proshchanie-zhertvam-politicheskikh-repressiy-posvyashchaetsya/",
     "detail": "Мемориал в память о жертвах политических репрессий.",
     "history": "Открыт в 2010 году.",
-    "historySource": "https://ru.wikipedia.org/wiki/Список_памятников_Барнаула"
+    "historySource": "https://visitaltai.info/where_visit/objects/monuments/pamyatnik-proshchanie-zhertvam-politicheskikh-repressiy-posvyashchaetsya/"
   },
   {
     "name": "Нулевой километр",
@@ -629,7 +629,7 @@ window.venueMonumentArt={
     "localSha256": "09f8b4e86f9d7d1a9723ad1cf6b962936b73a4dfd758eb311b8ecdc1eeff4420",
     "thematic": true,
     "credit": "Тематическая иллюстрация с помощью ИИ · не изображение памятника",
-    "source": "https://ru.wikipedia.org/wiki/Список_памятников_Барнаула",
+    "source": "https://visitaltai.info/where_visit/objects/monuments/pamyatnik-proshchanie-zhertvam-politicheskikh-repressiy-posvyashchaetsya/",
     "artAlt": "Тематическая иллюстрация: Памятник жертвам политических репрессий"
   },
   "Нулевой километр": {
