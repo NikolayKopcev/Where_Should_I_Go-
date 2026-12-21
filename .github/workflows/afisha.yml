@@ -6,7 +6,7 @@ on:
   schedule:
     - cron: '7,22,37,52 * * * *'
 permissions:
-  contents: write
+  contents: read
   pages: write
   id-token: write
 concurrency:
@@ -17,10 +17,38 @@ jobs:
     runs-on: ubuntu-latest
     environment: github-pages
     steps:
-      - uses: actions/checkout@v4
-      - run: node scripts/refresh.mjs
+      - name: Checkout agenda tools
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: tools
+          persist-credentials: false
+      - name: Checkout current public website
+        uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: site
+          persist-credentials: false
+      - name: Refresh only agenda data
+        working-directory: site
+        run: node ../tools/scripts/refresh.mjs
         continue-on-error: true
+      - name: Verify website assets before publishing
+        working-directory: site
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, pathlib, re
+          root = pathlib.Path('.')
+          sw = (root / 'sw.js').read_text()
+          paths = json.loads(re.search(r'^const SHELL = (.*);$', sw, re.M)[1])
+          hashes = json.loads(re.search(r'^const HASHES = (.*);$', sw, re.M)[1])
+          assert len(paths) == len(hashes) and len(paths) > 0
+          assert 'house-paintings.js' in paths
+          for path, expected in zip(paths, hashes):
+              assert hashlib.sha256((root / path).read_bytes()).hexdigest() == expected, path
+          print(f'Validated {len(paths)} assets')
+          PY
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: site
       - uses: actions/deploy-pages@v4
