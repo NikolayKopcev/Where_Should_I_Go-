@@ -47,7 +47,7 @@ function hasAgenda929(p){
 function monumentSectionCards(venues){
  const hasArt=p=>{
   const art=window.venueArtRegistry?.[p.name]||window.venueMonumentArt?.[p.name];
-  return !!(art?.status==='approved'&&art.art&&art.originalLocal&&!art.thematic);
+  return !!(art?.status==='approved'&&art.art&&(art.originalLocal||art.visualReference)&&!art.thematic);
  };
  const illustrated=venues.filter(hasArt), pending=venues.filter(p=>!hasArt(p));
  if(!illustrated.length||!pending.length)return grid(venues.map(placeCard));

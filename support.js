@@ -20,8 +20,8 @@
   $(gallery,'h2').textContent=name;
   const src=photo?im.originalLocal:(im.art||im.local);
   const img=$(gallery,'img');img.alt=im.artAlt||name;img.src=window.offlineFiles?.[src]||src;
-  $(gallery,'p').textContent=im.originalLocal?(photo?'Фотограф · '+im.author:im.artCredit)+'. '+(photo?im.note:im.changes):im.credit;
-  const links=gallery.querySelectorAll('a');links[0].href=im.source;links[0].textContent=im.thematic?'Исторический источник':'Источник фотографии';links[1].hidden=!!im.thematic;links[1].href=im.license||im.reference||im.source;links[1].textContent=im.license?'Лицензия':'Фоторепортаж о реставрации';
+  $(gallery,'p').textContent=im.originalLocal?(photo?'Фотограф · '+im.author:im.artCredit)+'. '+(photo?im.note:im.changes):im.visualReference?im.artCredit+'. '+im.changes:im.credit;
+  const links=gallery.querySelectorAll('a');links[0].href=im.source;links[0].textContent=im.thematic?'Исторический источник':im.visualReference?'Визуальный источник':'Источник фотографии';links[1].hidden=!!im.thematic||!!(im.visualReference&&!im.reference);links[1].href=im.license||im.reference||im.source;links[1].textContent=im.license?'Лицензия':im.visualReference?'Дополнительный источник':'Фоторепортаж о реставрации';
   gallery.querySelectorAll('.choice928 button').forEach((b,i)=>{
    b.hidden=!!i&&!im.originalLocal;b.setAttribute('aria-pressed',String(!!i===photo));b.onclick=()=>view(name,!!i);
   });

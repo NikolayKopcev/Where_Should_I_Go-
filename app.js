@@ -50,6 +50,12 @@ function venueImage(name,section,venue){
     return '<figure class="venue-image venue-art90"><img class="art929" loading="lazy" src="'+esc(window.offlineFiles?.[file]||file)+'" alt="'+caption+'"><figcaption>Тематическая иллюстрация с помощью ИИ. Детали могут отличаться.</figcaption></figure>';
   }
   const im=window.venueArtRegistry?.[key]||window.venueHousePaintings?.[key]||window.venueMonumentArt?.[key];
+  if(im?.status==='approved'&&im.visualReference&&im.art){
+    const src=window.offlineFiles?.[im.art]||im.art;
+    return '<figure class="venue-image venue-art90 venue-art-approved" data-venue-art="'+esc(key)+'">'+
+      '<button type="button" class="venue-art-zoom" data-art928="'+esc(key)+'" aria-label="Рассмотреть иллюстрацию · '+esc(key)+'"><img loading="lazy" decoding="async" src="'+esc(src)+'" alt="'+esc(im.artAlt)+'"></button>'+
+      '<figcaption>'+esc(im.credit)+'</figcaption><details class="venue-original90"><summary>Источники и авторство</summary><p>'+esc(im.artCredit)+'. '+esc(im.changes)+'</p>'+link(im.source,'Визуальный источник')+(im.reference?' · '+link(im.reference,'Дополнительный источник'):'')+'</details></figure>';
+  }
   if(!im||im.status!=='approved'||!im.art||!im.originalLocal){
     const illustration=window.venueHousePaintings?.[key]||window.venueHouseIllustrations?.[key]||window.venueMonumentArt?.[key];
     if(illustration){

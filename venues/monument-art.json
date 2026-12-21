@@ -34,12 +34,16 @@
     "note": "Оригинальная фотография доступна для сравнения. Изображение может не отражать текущее состояние объекта."
   },
   "Памятный знак К. Д. Фролову в Нагорном парке": {
-    "local": "venues/monument-da464b71d0c66578-painting.webp",
-    "localSha256": "4f497f41c3007e101600d90ad57ec0afd8315c468d4cd7743faaf717ec3a3e2f",
-    "thematic": true,
-    "credit": "Тематическая иллюстрация с помощью ИИ · не изображение памятника",
-    "source": "https://barnaul.press/news/sreda-barnaula-pamyatniki-nagornogo-parka.html",
-    "artAlt": "Тематическая иллюстрация: Памятный знак К. Д. Фролову в Нагорном парке"
+    "status": "approved",
+    "visualReference": true,
+    "art": "venues/monument-da464b71d0c66578-painting.webp",
+    "artSha256": "d265840aa2752eb68e5c92bb0e2bce64deff45562009997e1251f1c7e76e9ca2",
+    "source": "https://staslandia.ru/nagornyy-park",
+    "reference": "",
+    "credit": "Художественная иллюстрация · ИИ",
+    "artAlt": "Памятный знак К. Д. Фролову в Нагорном парке — художественная иллюстрация",
+    "artCredit": "Гид «Куда сегодня?» · самостоятельная художественная иллюстрация с помощью ИИ",
+    "changes": "Воссозданы характерные формы по визуальным источникам. Окружение, освещение, мелкие детали и надписи могут отличаться. Не документальная фотография."
   },
   "Памятник Ф. В. Геблеру": {
     "status": "approved",
@@ -76,12 +80,16 @@
     "note": "Оригинальная фотография доступна для сравнения; изображение может не отражать текущее состояние объекта."
   },
   "Памятник В. И. Ленину на улице Анатолия": {
-    "local": "venues/monument-f8e6154c0b355c7c-painting.webp",
-    "localSha256": "d5e94cadcf50a6f411b8701f346a57388e49ece2d3297819d76ed7f6019fdb8c",
-    "thematic": true,
-    "credit": "Тематическая иллюстрация с помощью ИИ · не изображение памятника",
-    "source": "https://ru.wikipedia.org/wiki/Список_памятников_Барнаула",
-    "artAlt": "Тематическая иллюстрация: Памятник В. И. Ленину на улице Анатолия"
+    "status": "approved",
+    "visualReference": true,
+    "art": "venues/monument-f8e6154c0b355c7c-painting.webp",
+    "artSha256": "da337a8beff4c5227708f8829c1145604309473694d0129f868e022e62a11956",
+    "source": "https://www.amic.ru/news/esche-zhiv-kakie-pamyatniki-vozhdyu-revolyucii-leninu-esche-ostalis-v-barnaule-551854",
+    "reference": "",
+    "credit": "Художественная иллюстрация · ИИ",
+    "artAlt": "Памятник В. И. Ленину на улице Анатолия — художественная иллюстрация",
+    "artCredit": "Гид «Куда сегодня?» · самостоятельная художественная иллюстрация с помощью ИИ",
+    "changes": "Воссозданы характерные формы по визуальным источникам. Окружение, освещение, мелкие детали и надписи могут отличаться. Не документальная фотография."
   },
   "Памятник целиннику": {
     "status": "approved",
@@ -186,12 +194,16 @@
     "note": "Оригинальная фотография доступна для сравнения. Изображение может не отражать текущее состояние объекта."
   },
   "Бюст И. В. Присягина": {
-    "local": "venues/monument-00edde565b62b3c9-painting.webp",
-    "localSha256": "01cbb44d39cdc5586ac902854c52041c77f48372c82961ddd66b1a1d3a157e3c",
-    "thematic": true,
-    "credit": "Тематическая иллюстрация с помощью ИИ · не изображение памятника",
-    "source": "https://altapress.ru/amp/story/211327",
-    "artAlt": "Тематическая иллюстрация: Бюст И. В. Присягина"
+    "status": "approved",
+    "visualReference": true,
+    "art": "venues/monument-00edde565b62b3c9-painting.webp",
+    "artSha256": "bf571b43da615bfb8ac89e2b087cd6c93b235daec5edc0ea8a952fffc5ae5256",
+    "source": "https://www.tripadvisor.ru/Attraction_Review-g737147-d27539848-Reviews-I_V_Prisyaginu_Monument-Barnaul_Altai_Krai_Siberian_District.html",
+    "reference": "https://altapress.ru/amp/story/211327",
+    "credit": "Художественная иллюстрация · ИИ",
+    "artAlt": "Бюст И. В. Присягина — художественная иллюстрация",
+    "artCredit": "Гид «Куда сегодня?» · самостоятельная художественная иллюстрация с помощью ИИ",
+    "changes": "Воссозданы характерные формы по визуальным источникам. Окружение, освещение, мелкие детали и надписи могут отличаться. Не документальная фотография."
   },
   "Бюст В. Е. Смирнова": {
     "status": "approved",
@@ -211,20 +223,28 @@
     "note": "Оригинальная фотография доступна для сравнения. Изображение может не отражать текущее состояние объекта."
   },
   "Бюст К. Д. Фролова у техникума": {
-    "local": "venues/monument-f051d90075cce15d-painting.webp",
-    "localSha256": "8fdda56521c033f6539c1f1a8f28d2eaf6a15acde10c2c2b6562dbb06892a95d",
-    "thematic": true,
-    "credit": "Тематическая иллюстрация с помощью ИИ · не изображение памятника",
-    "source": "https://staslandia.ru/pamyatniki/article_post/pamyatniki?scrollto=1",
-    "artAlt": "Тематическая иллюстрация: Бюст К. Д. Фролова у техникума"
+    "status": "approved",
+    "visualReference": true,
+    "art": "venues/monument-f051d90075cce15d-painting.webp",
+    "artSha256": "888e26eff05b5c5285bd593cdf171bdff4a34073406d38ea36c9191cedd53e56",
+    "source": "https://staslandia.ru/pamyatniki/article_post/pamyatniki",
+    "reference": "https://www.tripadvisor.ru/Attraction_Review-g737147-d27539350-Reviews-P_K_Frolova_Monument_Bust-Barnaul_Altai_Krai_Siberian_District.html",
+    "credit": "Художественная иллюстрация · ИИ",
+    "artAlt": "Бюст К. Д. Фролова у техникума — художественная иллюстрация",
+    "artCredit": "Гид «Куда сегодня?» · самостоятельная художественная иллюстрация с помощью ИИ",
+    "changes": "Воссозданы характерные формы по визуальным источникам. Окружение, освещение, мелкие детали и надписи могут отличаться. Не документальная фотография."
   },
   "Бюст М. К. Цаплина": {
-    "local": "venues/monument-0927e3e5db4e20db-painting.webp",
-    "localSha256": "c76f04ee3b6004fe495e76ada0b52b0010016d2fb377732fde92a95dfe723e5a",
-    "thematic": true,
-    "credit": "Тематическая иллюстрация с помощью ИИ · не изображение памятника",
-    "source": "https://ru.wikipedia.org/wiki/Список_памятников_Барнаула",
-    "artAlt": "Тематическая иллюстрация: Бюст М. К. Цаплина"
+    "status": "approved",
+    "visualReference": true,
+    "art": "venues/monument-0927e3e5db4e20db-painting.webp",
+    "artSha256": "388e2e21565d86d2732523e7c4a6b0e3164d6784223bcdda4af7b8c0626263ad",
+    "source": "https://tolknews.ru/obsestvo/196478-krasta-i-obayanie-zelenih-ugolkov-pamyati-chem-zhivut-skveri-tsentra-barnaula-foto",
+    "reference": "",
+    "credit": "Художественная иллюстрация · ИИ",
+    "artAlt": "Бюст М. К. Цаплина — художественная иллюстрация",
+    "artCredit": "Гид «Куда сегодня?» · самостоятельная художественная иллюстрация с помощью ИИ",
+    "changes": "Воссозданы характерные формы по визуальным источникам. Окружение, освещение, мелкие детали и надписи могут отличаться. Не документальная фотография."
   },
   "Сквер павших борцов за социализм": {
     "status": "approved",
@@ -261,28 +281,40 @@
     "note": "Оригинальная фотография доступна для сравнения; изображение может не отражать текущее состояние объекта."
   },
   "Самолёт Л-39 на Взлётной": {
-    "local": "venues/monument-e28a492a96281ef2-painting.webp",
-    "localSha256": "0f3ce158d438cc9bf06be179005a6665156fa45d799e38cdf248b106f7e303e4",
-    "thematic": true,
-    "credit": "Тематическая иллюстрация с помощью ИИ · не изображение памятника",
-    "source": "https://altai.aif.ru/society/pamyatnik-samolet_v_barnaule_snimut_i_otremontiruyut",
-    "artAlt": "Тематическая иллюстрация: Самолёт Л-39 на Взлётной"
+    "status": "approved",
+    "visualReference": true,
+    "art": "venues/monument-e28a492a96281ef2-painting.webp",
+    "artSha256": "7883cd63e4486b58bc046c9123a009673b4b718aa866e7aa1bd851fafb788dc9",
+    "source": "https://www.alt.kp.ru/online/news/5008075/",
+    "reference": "",
+    "credit": "Художественная иллюстрация · ИИ",
+    "artAlt": "Самолёт Л-39 на Взлётной — художественная иллюстрация",
+    "artCredit": "Гид «Куда сегодня?» · самостоятельная художественная иллюстрация с помощью ИИ",
+    "changes": "Воссозданы характерные формы по визуальным источникам. Окружение, освещение, мелкие детали и надписи могут отличаться. Не документальная фотография."
   },
   "Самолёт Як-52": {
-    "local": "venues/monument-776f2a5d90f0495b-painting.webp",
-    "localSha256": "212e70f746973ade11d08771ff1a1cad56872dacf3426cbcb13539e394fb1d25",
-    "thematic": true,
-    "credit": "Тематическая иллюстрация с помощью ИИ · не изображение памятника",
-    "source": "https://ru.wikipedia.org/wiki/Список_памятников_Барнаула",
-    "artAlt": "Тематическая иллюстрация: Самолёт Як-52"
+    "status": "approved",
+    "visualReference": true,
+    "art": "venues/monument-776f2a5d90f0495b-painting.webp",
+    "artSha256": "b7aa3f78876ffc640759b0d70ef85c06058e1a15639747c639e13166349c1174",
+    "source": "https://yandex.com/maps/org/samol_t_yak_52/72616020258/",
+    "reference": "",
+    "credit": "Художественная иллюстрация · ИИ",
+    "artAlt": "Самолёт Як-52 — художественная иллюстрация",
+    "artCredit": "Гид «Куда сегодня?» · самостоятельная художественная иллюстрация с помощью ИИ",
+    "changes": "Воссозданы характерные формы по визуальным источникам. Окружение, освещение, мелкие детали и надписи могут отличаться. Не документальная фотография."
   },
   "Самолёт Л-39 в Новосиликатном": {
-    "local": "venues/monument-37a2eb51c12c2975-painting.webp",
-    "localSha256": "dbd1809debfaa47552228010063d370df0d3dd1b2e65ff29dd35d596b8f53427",
-    "thematic": true,
-    "credit": "Тематическая иллюстрация с помощью ИИ · не изображение памятника",
-    "source": "https://ru.wikipedia.org/wiki/Список_памятников_Барнаула",
-    "artAlt": "Тематическая иллюстрация: Самолёт Л-39 в Новосиликатном"
+    "status": "approved",
+    "visualReference": true,
+    "art": "venues/monument-37a2eb51c12c2975-painting.webp",
+    "artSha256": "1b46f27cc6099da1700ce2345f29d770b27656b21551eac57f86a1a137bf6736",
+    "source": "https://www.akzs.ru/news/96/65952",
+    "reference": "https://www.ap22.ru/paper/V-Barnaule-pokrasili-samolet-na-ulitse-Novosibirskoy.html",
+    "credit": "Художественная иллюстрация · ИИ",
+    "artAlt": "Самолёт Л-39 в Новосиликатном — художественная иллюстрация",
+    "artCredit": "Гид «Куда сегодня?» · самостоятельная художественная иллюстрация с помощью ИИ",
+    "changes": "Воссозданы характерные формы по визуальным источникам. Окружение, освещение, мелкие детали и надписи могут отличаться. Не документальная фотография."
   },
   "Памятник Виктору Цою": {
     "status": "approved",
@@ -327,12 +359,16 @@
     "note": "Оригинальная фотография доступна для сравнения; изображение может не отражать текущее состояние объекта."
   },
   "Бюст И. В. Панфилова": {
-    "local": "venues/monument-369de6d789a3def5-painting.webp",
-    "localSha256": "66e8dce554a50a06a8b81569076c525ebf24ccf51e8c988f06c255c95ff32a69",
-    "thematic": true,
-    "credit": "Тематическая иллюстрация с помощью ИИ · не изображение памятника",
-    "source": "https://new.barnaul.org/committee_information/komitet-po-kulture-goroda-barnaula/obekty-kulturnogo-naslediya/perechen-pamyatnikov-i-pamyatnykh-znakov-posvyashchennykh-sobytiyam-velikoy-otechestvennoy-voyny-ras.html",
-    "artAlt": "Тематическая иллюстрация: Бюст И. В. Панфилова"
+    "status": "approved",
+    "visualReference": true,
+    "art": "venues/monument-369de6d789a3def5-painting.webp",
+    "artSha256": "94158fd95ce9759915b012dcf069a67a62796393e6ddbf6ebbab6af1f5beee5e",
+    "source": "https://barnaul.press/news/sreda-barnaula-pamyatniki-geroyam-voyny.html",
+    "reference": "",
+    "credit": "Художественная иллюстрация · ИИ",
+    "artAlt": "Бюст И. В. Панфилова — художественная иллюстрация",
+    "artCredit": "Гид «Куда сегодня?» · самостоятельная художественная иллюстрация с помощью ИИ",
+    "changes": "Воссозданы характерные формы по визуальным источникам. Окружение, освещение, мелкие детали и надписи могут отличаться. Не документальная фотография."
   },
   "Бюст А. М. Матросова": {
     "status": "approved",
@@ -352,12 +388,16 @@
     "note": "Оригинальная фотография доступна для сравнения. Изображение может не отражать текущее состояние объекта."
   },
   "Стела «Город трудовой доблести»": {
-    "local": "venues/monument-e9a96f430eaec8cc-painting.webp",
-    "localSha256": "9a1517ba0ff77c3e6936e4edd2f2173f1fc72ccdc1d7aad1f6a62f10eb03958b",
-    "thematic": true,
-    "credit": "Тематическая иллюстрация с помощью ИИ · не изображение памятника",
-    "source": "https://new.barnaul.org/committee_information/komitet-po-kulture-goroda-barnaula/obekty-kulturnogo-naslediya/perechen-pamyatnikov-i-pamyatnykh-znakov-posvyashchennykh-sobytiyam-velikoy-otechestvennoy-voyny-ras.html",
-    "artAlt": "Тематическая иллюстрация: Стела «Город трудовой доблести»"
+    "status": "approved",
+    "visualReference": true,
+    "art": "venues/monument-e9a96f430eaec8cc-painting.webp",
+    "artSha256": "86f03a239903088fd38903ad21fa9ebb1af356b219e4d75a5e67a16c3d80f52c",
+    "source": "https://tolknews.ru/obsestvo/151367-chto-proizoshlo-s-plitkoy-na-stele-gorod-trudovoy-doblesti-v-barnaule",
+    "reference": "",
+    "credit": "Художественная иллюстрация · ИИ",
+    "artAlt": "Стела «Город трудовой доблести» — художественная иллюстрация",
+    "artCredit": "Гид «Куда сегодня?» · самостоятельная художественная иллюстрация с помощью ИИ",
+    "changes": "Воссозданы характерные формы по визуальным источникам. Окружение, освещение, мелкие детали и надписи могут отличаться. Не документальная фотография."
   },
   "Колыванская ваза к 250-летию Барнаула": {
     "status": "approved",
@@ -394,12 +434,16 @@
     "note": "Оригинальная фотография доступна для сравнения; изображение может не отражать текущее состояние объекта."
   },
   "Памятник В. М. Шукшину": {
-    "local": "venues/monument-6acaa599edc5acab-painting.webp",
-    "localSha256": "34d7492d7e289352506f2a308e0552255da2647b90718d8783298b489702921e",
-    "thematic": true,
-    "credit": "Тематическая иллюстрация с помощью ИИ · не изображение памятника",
-    "source": "https://altlib.ru/pamyatnyie-mesta/pamyatniki-v-m-shukshinu/",
-    "artAlt": "Тематическая иллюстрация: Памятник В. М. Шукшину"
+    "status": "approved",
+    "visualReference": true,
+    "art": "venues/monument-6acaa599edc5acab-painting.webp",
+    "artSha256": "ef60098629d2ab37471b8f18701f0b7e74f0f2f8597787f76ca180db28e6582b",
+    "source": "https://visitaltai.info/where_visit/objects/monuments/pamyatnik-vasiliyu-shukshinu-v-barnaule/",
+    "reference": "https://tolknews.ru/telekanal/146366-kak-v-barnaule-mogut-blagoustroit-alleyu-u-pamyatnika-shukshina",
+    "credit": "Художественная иллюстрация · ИИ",
+    "artAlt": "Памятник В. М. Шукшину — художественная иллюстрация",
+    "artCredit": "Гид «Куда сегодня?» · самостоятельная художественная иллюстрация с помощью ИИ",
+    "changes": "Воссозданы характерные формы по визуальным источникам. Окружение, освещение, мелкие детали и надписи могут отличаться. Не документальная фотография."
   },
   "Мемориал Славы": {
     "status": "approved",
@@ -419,28 +463,40 @@
     "note": "Оригинальная фотография доступна для сравнения; изображение может не отражать текущее состояние объекта."
   },
   "Памятник переселенцам на Алтай": {
-    "local": "venues/monument-ad687d3cf638d857-painting.webp",
-    "localSha256": "eebb49fc4137e6fe195e37ea3fcb8dcb0b6381447db3a53091f115c8c4d2d04b",
-    "thematic": true,
-    "credit": "Тематическая иллюстрация с помощью ИИ · не изображение памятника",
+    "status": "approved",
+    "visualReference": true,
+    "art": "venues/monument-ad687d3cf638d857-painting.webp",
+    "artSha256": "8e189bf5dd923a4c64fb83ae071a25afaf48183e4dbb42b4644a3cd2ddc0502e",
     "source": "https://visitaltai.info/where_visit/objects/monuments/pamyatnik-pereselentsam-na-altay/",
-    "artAlt": "Тематическая иллюстрация: Памятник переселенцам на Алтай"
+    "reference": "https://www.kp.ru/russia/barnaul/dostoprimechatelnosti/",
+    "credit": "Художественная иллюстрация · ИИ",
+    "artAlt": "Памятник переселенцам на Алтай — художественная иллюстрация",
+    "artCredit": "Гид «Куда сегодня?» · самостоятельная художественная иллюстрация с помощью ИИ",
+    "changes": "Воссозданы характерные формы по визуальным источникам. Окружение, освещение, мелкие детали и надписи могут отличаться. Не документальная фотография."
   },
   "Памятник А. С. Пушкину": {
-    "local": "venues/monument-c7e08471adf6a744-painting.webp",
-    "localSha256": "a73babc21b5be8e6cfaab7ab61b69755991e07bc3ddb281a05143398460a4568",
-    "thematic": true,
-    "credit": "Тематическая иллюстрация с помощью ИИ · не изображение памятника",
-    "source": "https://guestcard.barnaul.org/objects/where_visit/Monuments/skver-imeni-pushkina/",
-    "artAlt": "Тематическая иллюстрация: Памятник А. С. Пушкину"
+    "status": "approved",
+    "visualReference": true,
+    "art": "venues/monument-c7e08471adf6a744-painting.webp",
+    "artSha256": "1980fb93f2d5f8cdf6603abc415d217cf6031f9ee10e0e5d1606bd9fc43e4068",
+    "source": "https://visitaltai.info/where_visit/objects/monuments/pamyatnik-a-s-pushkinu/",
+    "reference": "https://staslandia.ru/pamyatniki",
+    "credit": "Художественная иллюстрация · ИИ",
+    "artAlt": "Памятник А. С. Пушкину — художественная иллюстрация",
+    "artCredit": "Гид «Куда сегодня?» · самостоятельная художественная иллюстрация с помощью ИИ",
+    "changes": "Воссозданы характерные формы по визуальным источникам. Окружение, освещение, мелкие детали и надписи могут отличаться. Не документальная фотография."
   },
   "Памятник Владимиру Высоцкому": {
-    "local": "venues/monument-b4cf94b732e6f6fd-painting.webp",
-    "localSha256": "8e90a8d2e953a33a92a0f4d9b226a46df19f23f4eec395f6049dbadfd069579c",
-    "thematic": true,
-    "credit": "Тематическая иллюстрация с помощью ИИ · не изображение памятника",
-    "source": "https://goru.travel/barnaul/places/pamyatniki-skulptury-memorialy",
-    "artAlt": "Тематическая иллюстрация: Памятник Владимиру Высоцкому"
+    "status": "approved",
+    "visualReference": true,
+    "art": "venues/monument-b4cf94b732e6f6fd-painting.webp",
+    "artSha256": "21946a9bbdbbfc119075366e8305f1200bd7f9b328059700fb8a52356d393de3",
+    "source": "https://www.etovidel.net/sights/pamiatnik-v-s-vysockomu-1/",
+    "reference": "https://staslandia.ru/pamyatniki",
+    "credit": "Художественная иллюстрация · ИИ",
+    "artAlt": "Памятник Владимиру Высоцкому — художественная иллюстрация",
+    "artCredit": "Гид «Куда сегодня?» · самостоятельная художественная иллюстрация с помощью ИИ",
+    "changes": "Воссозданы характерные формы по визуальным источникам. Окружение, освещение, мелкие детали и надписи могут отличаться. Не документальная фотография."
   },
   "Танк Т-34-85": {
     "status": "approved",
