@@ -394,7 +394,7 @@ Android-приложение. Каталог и городские дополн�
     const cards=root.matches?.('.card')?[root]:Array.from(root.querySelectorAll?.('.card')||[]);
     cards.forEach(card=>{
       const image=card.querySelector('.venue-image'),name=card.querySelector('h3')?.textContent;
-      if(!card.dataset.venue||!name||(image?.classList.contains("venue-art-approved")||image?.classList.contains("house-photo")||image?.classList.contains("house-illustration"))||card.querySelector('.venue-gallery'))return;
+      if(!card.dataset.venue||!name||(image?.classList.contains("venue-art-approved")||image?.classList.contains("house-photo")||image?.classList.contains("house-illustration"))||card.querySelector('.venue-gallery,.monument-art-pending'))return;
       const venue=window.places?.find(p=>p.name===card.dataset.venue);
       if(!venue)return;
       const more=document.createElement('details');more.className='venue-gallery';
@@ -422,7 +422,8 @@ Android-приложение. Каталог и городские дополн�
   locales.forEach(code=>language.add(new Option(languages[code],code)));
   const variant=control.querySelector('#guide-variant'), preview=control.querySelector('#guide-variant-preview');
   // Visual theme catalogue. Only an explicit selection changes the saved theme.
-  add(`Галерея оформлений|Theme gallery|主题画廊|थीम गैलरी|Безендіру галереясы|Designgalerie
+  add(`Рисунок по проверенной фотографии пока не готов.|Artwork based on a verified photograph is not ready yet.|基于已核实照片的绘画尚未完成。|सत्यापित तस्वीर पर आधारित चित्र अभी तैयार नहीं है।|Тикшерелгән фотога нигезләнгән рәсем әлегә әзер түгел.|Eine Illustration nach einem geprüften Foto ist noch nicht verfügbar.
+Галерея оформлений|Theme gallery|主题画廊|थीम गैलरी|Безендіру галереясы|Designgalerie
 Все стили|All styles|所有主题|सभी शैलियाँ|Барлық стильдер|Alle Stile
 Выбрано|Selected|已选择|चयनित|Таңдалды|Ausgewählt
 Выбрать оформление|Choose a theme|选择主题|थीम चुनें|Безендіруді таңдау|Design auswählen

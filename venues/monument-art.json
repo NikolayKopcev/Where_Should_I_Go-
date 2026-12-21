@@ -17,12 +17,21 @@
     "note": "Оригинальная фотография доступна для сравнения; изображение может не отражать текущее состояние объекта."
   },
   "Памятник В. К. Штильке": {
-    "local": "venues/monument-3a5b09e6173ad275-painting.webp",
-    "localSha256": "b9e391e28509022b852c719138c18ead3e446ba275d9f8d0c2d5b0b0808271b2",
-    "thematic": true,
-    "credit": "Тематическая иллюстрация с помощью ИИ · не изображение памятника",
-    "source": "https://barnaul.press/news/sreda-barnaula-pamyatniki-nagornogo-parka.html",
-    "artAlt": "Тематическая иллюстрация: Памятник В. К. Штильке"
+    "status": "approved",
+    "art": "venues/monument-3a5b09e6173ad275-painting.webp",
+    "artSha256": "71abbbd34d0669f48e3ac0923d42cf604e6c8f1e50c28c10c4e98084d8d43e2c",
+    "originalLocal": "venues/monument-3a5b09e6173ad275-original.webp",
+    "originalSha256": "af1f9b24d786efa91ba0afca47767dc1494f878f495a4034dc6cc4e8ad82296c",
+    "author": "Vyacheslav Bukharov",
+    "credit": "Vyacheslav Bukharov · CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mountain_Park_%28Barnaul%29-2021_-_5.jpeg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Mountain_Park_%28Barnaul%29-2021_-_5.jpeg",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artAlt": "Памятник В. К. Штильке — художественная иллюстрация по фото",
+    "artCredit": "Гид «Куда сегодня?» · рисунок с помощью ИИ по фотографии Vyacheslav Bukharov",
+    "changes": "Художественная переработка фотографии. Сохранены характерные формы памятника и постамента; рекламные вывески не добавлены. Окружение, надписи и освещение могут отличаться. Рисунок распространяется на условиях лицензии исходного фото.",
+    "note": "Оригинальная фотография доступна для сравнения. Изображение может не отражать текущее состояние объекта."
   },
   "Памятный знак К. Д. Фролову в Нагорном парке": {
     "local": "venues/monument-da464b71d0c66578-painting.webp",
@@ -33,12 +42,21 @@
     "artAlt": "Тематическая иллюстрация: Памятный знак К. Д. Фролову в Нагорном парке"
   },
   "Памятник Ф. В. Геблеру": {
-    "local": "venues/monument-7b30614b891016ef-painting.webp",
-    "localSha256": "7f7ece5ca1d84183340328ace3cda3cb505173f0f87f17446598cfacf86217aa",
-    "thematic": true,
-    "credit": "Тематическая иллюстрация с помощью ИИ · не изображение памятника",
-    "source": "https://barnaul.press/news/sreda-barnaula-pamyatniki-nagornogo-parka.html",
-    "artAlt": "Тематическая иллюстрация: Памятник Ф. В. Геблеру"
+    "status": "approved",
+    "art": "venues/monument-7b30614b891016ef-painting.webp",
+    "artSha256": "eb4c07c66bacc8585510a0fc78c55af3cd64dc18f14fb7b07fa25c54cfa75d66",
+    "originalLocal": "venues/monument-7b30614b891016ef-original.webp",
+    "originalSha256": "12455df7272902af505d243734273b3a928cea5bfe1bb135799ee2cefc1cff9f",
+    "author": "Vyacheslav Bukharov",
+    "credit": "Vyacheslav Bukharov · CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mountain_Park_%28Barnaul%29-2021_-_4.jpeg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/15/Mountain_Park_%28Barnaul%29-2021_-_4.jpeg",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artAlt": "Памятник Ф. В. Геблеру — художественная иллюстрация по фото",
+    "artCredit": "Гид «Куда сегодня?» · рисунок с помощью ИИ по фотографии Vyacheslav Bukharov",
+    "changes": "Художественная переработка фотографии. Сохранены характерные формы памятника и постамента; рекламные вывески не добавлены. Окружение, надписи и освещение могут отличаться. Рисунок распространяется на условиях лицензии исходного фото.",
+    "note": "Оригинальная фотография доступна для сравнения. Изображение может не отражать текущее состояние объекта."
   },
   "Памятник В. И. Ленину на площади Советов": {
     "status": "approved",
@@ -66,12 +84,21 @@
     "artAlt": "Тематическая иллюстрация: Памятник В. И. Ленину на улице Анатолия"
   },
   "Памятник целиннику": {
-    "local": "venues/monument-b2e9cfa66f6eb5aa-painting.webp",
-    "localSha256": "22293e54b5dc81b613ab13e96a1dcd5e2ba32e24f7abeb8c3b5c3610001f8087",
-    "thematic": true,
-    "credit": "Тематическая иллюстрация с помощью ИИ · не изображение памятника",
-    "source": "https://new.barnaul.org/committee_information/komitet-po-kulture-goroda-barnaula/obekty-kulturnogo-naslediya/perechen-obektov-kulturnogo-naslediya-pamyatnikov-istorii-i-kultury-raspolozhennykh-na-territorii-go.html",
-    "artAlt": "Тематическая иллюстрация: Памятник целиннику"
+    "status": "approved",
+    "art": "venues/monument-b2e9cfa66f6eb5aa-painting.webp",
+    "artSha256": "e043ffc36501a033e4f59a7cd03cea8bea1c04cf9ba65b7f31f14fc30ead1375",
+    "originalLocal": "venues/monument-b2e9cfa66f6eb5aa-original.webp",
+    "originalSha256": "4146a45aae292b11987b16c13a4333c8091b082061edbd96de702d5e7a7e90b4",
+    "author": "BolGruz12",
+    "credit": "BolGruz12 · CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Zelinnik_mini.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/Zelinnik_mini.jpg",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artAlt": "Памятник целиннику — художественная иллюстрация по фото",
+    "artCredit": "Гид «Куда сегодня?» · рисунок с помощью ИИ по фотографии BolGruz12",
+    "changes": "Художественная переработка фотографии. Сохранены характерные формы памятника и постамента; рекламные вывески не добавлены. Окружение, надписи и освещение могут отличаться. Рисунок распространяется на условиях лицензии исходного фото.",
+    "note": "Оригинальная фотография доступна для сравнения. Изображение может не отражать текущее состояние объекта."
   },
   "Бюст Киры Баева": {
     "status": "approved",
@@ -91,12 +118,21 @@
     "note": "Оригинальная фотография доступна для сравнения; изображение может не отражать текущее состояние объекта."
   },
   "Памятный знак Ф. Э. Дзержинскому": {
-    "local": "venues/monument-d8f1844630113fe5-painting.webp",
-    "localSha256": "2f4943b9e4d390e382a8f285c9945cf9826efb3ede80cf096056a7ac025fc352",
-    "thematic": true,
-    "credit": "Тематическая иллюстрация с помощью ИИ · не изображение памятника",
-    "source": "https://ru.wikipedia.org/wiki/Список_памятников_Барнаула",
-    "artAlt": "Тематическая иллюстрация: Памятный знак Ф. Э. Дзержинскому"
+    "status": "approved",
+    "art": "venues/monument-d8f1844630113fe5-painting.webp",
+    "artSha256": "4b8cf21a20499e93fa7e8b76a0ef1667ee37bf3d47a1965933c349f4fcf842a2",
+    "originalLocal": "venues/monument-d8f1844630113fe5-original.webp",
+    "originalSha256": "70f10710500f2382650fef7f0494f71a73ffa881f6d02672169d01929907ab4d",
+    "author": "Николай Даренский",
+    "credit": "Николай Даренский · CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D1%8B%D0%B9_%D0%B7%D0%BD%D0%B0%D0%BA_%D0%B2_%D1%87%D0%B5%D1%81%D1%82%D1%8C_%D0%A4._%D0%AD._%D0%94%D0%B7%D0%B5%D1%80%D0%B6%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0%2C_30%2C_%D0%91%D0%B0%D1%80%D0%BD%D0%B0%D1%83%D0%BB%2C_%D0%90%D0%BB%D1%82%D0%B0%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D1%80%D0%B0%D0%B9.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bb/%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D1%8B%D0%B9_%D0%B7%D0%BD%D0%B0%D0%BA_%D0%B2_%D1%87%D0%B5%D1%81%D1%82%D1%8C_%D0%A4._%D0%AD._%D0%94%D0%B7%D0%B5%D1%80%D0%B6%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0%2C_30%2C_%D0%91%D0%B0%D1%80%D0%BD%D0%B0%D1%83%D0%BB%2C_%D0%90%D0%BB%D1%82%D0%B0%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D1%80%D0%B0%D0%B9.jpg",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artAlt": "Памятный знак Ф. Э. Дзержинскому — художественная иллюстрация по фото",
+    "artCredit": "Гид «Куда сегодня?» · рисунок с помощью ИИ по фотографии Николай Даренский",
+    "changes": "Художественная переработка фотографии. Сохранены характерные формы памятника и постамента; рекламные вывески не добавлены. Окружение, надписи и освещение могут отличаться. Рисунок распространяется на условиях лицензии исходного фото.",
+    "note": "Оригинальная фотография доступна для сравнения. Изображение может не отражать текущее состояние объекта."
   },
   "Бюст М. А. Лисавенко": {
     "local": "venues/monument-9312f98383aad5d1-painting.webp",
@@ -164,12 +200,21 @@
     "artAlt": "Тематическая иллюстрация: Бюст М. К. Цаплина"
   },
   "Сквер павших борцов за социализм": {
-    "local": "venues/monument-0454cfe076e9abf3-painting.webp",
-    "localSha256": "b57997845591d4fecb074f7ffde4ca6770fa9e0cbe67b8a8aa542e19ebf71bcf",
-    "thematic": true,
-    "credit": "Тематическая иллюстрация с помощью ИИ · не изображение памятника",
-    "source": "https://ru.wikipedia.org/wiki/Список_памятников_Барнаула",
-    "artAlt": "Тематическая иллюстрация: Сквер павших борцов за социализм"
+    "status": "approved",
+    "art": "venues/monument-0454cfe076e9abf3-painting.webp",
+    "artSha256": "f3fa54462b6f9010ed07bcb4580d25039a9d270f021bf367db67364681ded703",
+    "originalLocal": "venues/monument-0454cfe076e9abf3-original.webp",
+    "originalSha256": "7bfd1103f5b6304c2e4c1a0f13cad8d48c622074d6edb9055396f2ea31274c68",
+    "author": "Николай Даренский",
+    "credit": "Николай Даренский · CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B8%D0%BA_%D0%BD%D0%B0_%D0%B1%D1%80%D0%B0%D1%82%D1%81%D0%BA%D0%B8%D1%85_%D0%BC%D0%BE%D0%B3%D0%B8%D0%BB%D0%B0%D1%85_%D0%B1%D0%BE%D1%80%D1%86%D0%BE%D0%B2_%D0%B7%D0%B0_%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D1%83%D1%8E_%D0%B2%D0%BB%D0%B0%D1%81%D1%82%D1%8C%2C_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0%2C_17-28%2C_%D0%91%D0%B0%D1%80%D0%BD%D0%B0%D1%83%D0%BB%2C_%D0%90%D0%BB%D1%82%D0%B0%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D1%80%D0%B0%D0%B9.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fa/%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B8%D0%BA_%D0%BD%D0%B0_%D0%B1%D1%80%D0%B0%D1%82%D1%81%D0%BA%D0%B8%D1%85_%D0%BC%D0%BE%D0%B3%D0%B8%D0%BB%D0%B0%D1%85_%D0%B1%D0%BE%D1%80%D1%86%D0%BE%D0%B2_%D0%B7%D0%B0_%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D1%83%D1%8E_%D0%B2%D0%BB%D0%B0%D1%81%D1%82%D1%8C%2C_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0%2C_17-28%2C_%D0%91%D0%B0%D1%80%D0%BD%D0%B0%D1%83%D0%BB%2C_%D0%90%D0%BB%D1%82%D0%B0%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D1%80%D0%B0%D0%B9.jpg",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artAlt": "Сквер павших борцов за социализм — художественная иллюстрация по фото",
+    "artCredit": "Гид «Куда сегодня?» · рисунок с помощью ИИ по фотографии Николай Даренский",
+    "changes": "Художественная переработка фотографии. Сохранены характерные формы памятника и постамента; рекламные вывески не добавлены. Окружение, надписи и освещение могут отличаться. Рисунок распространяется на условиях лицензии исходного фото.",
+    "note": "Оригинальная фотография доступна для сравнения. Изображение может не отражать текущее состояние объекта."
   },
   "Памятный обелиск в Нагорном парке": {
     "status": "approved",
@@ -213,12 +258,21 @@
     "artAlt": "Тематическая иллюстрация: Самолёт Л-39 в Новосиликатном"
   },
   "Памятник Виктору Цою": {
-    "local": "venues/monument-085e5583ed2740ba-painting.webp",
-    "localSha256": "1110ff3868c976c2dd30479de006e428059a5cbcc454c67ff98c9f72ebcc4db0",
-    "thematic": true,
-    "credit": "Тематическая иллюстрация с помощью ИИ · не изображение памятника",
-    "source": "https://barnaul.press/news/sreda-barnaula-pamyatnik-viktoru-tsoyu.html",
-    "artAlt": "Тематическая иллюстрация: Памятник Виктору Цою"
+    "status": "approved",
+    "art": "venues/monument-085e5583ed2740ba-painting.webp",
+    "artSha256": "11097c50c996294c064d64118559af2e5b8290593d493135828d9db919877c87",
+    "originalLocal": "venues/monument-085e5583ed2740ba-original.webp",
+    "originalSha256": "edc4653577ec69af3bb2bd9d0fd4bc73a6e6765ee44cacd8b1304530bf109758",
+    "author": "Oper22",
+    "credit": "Oper22 · CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B8%D0%BA_%D0%A6%D0%BE%D1%8E_%D0%B2_%D0%91%D0%B0%D1%80%D0%BD%D0%B0%D1%83%D0%BB%D0%B5.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/49/%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B8%D0%BA_%D0%A6%D0%BE%D1%8E_%D0%B2_%D0%91%D0%B0%D1%80%D0%BD%D0%B0%D1%83%D0%BB%D0%B5.jpg",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artAlt": "Памятник Виктору Цою — художественная иллюстрация по фото",
+    "artCredit": "Гид «Куда сегодня?» · рисунок с помощью ИИ по фотографии Oper22",
+    "changes": "Художественная переработка фотографии. Сохранены характерные формы памятника и постамента; рекламные вывески не добавлены. Окружение, надписи и освещение могут отличаться. Рисунок распространяется на условиях лицензии исходного фото.",
+    "note": "Оригинальная фотография доступна для сравнения. Изображение может не отражать текущее состояние объекта."
   },
   "Памятник жертвам политических репрессий": {
     "local": "venues/monument-152e76755ce4a66c-painting.webp",

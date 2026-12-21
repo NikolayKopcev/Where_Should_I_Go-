@@ -54,7 +54,7 @@ function venueImage(name,section,venue){
     const illustration=window.venueHousePaintings?.[key]||window.venueHouseIllustrations?.[key]||window.venueMonumentArt?.[key];
     if(illustration){
       const src=window.offlineFiles?.[illustration.local]||illustration.local;
-      if(illustration.thematic)return '<figure class="venue-image venue-art90 house-illustration monument-illustration"><button type="button" class="venue-art-zoom" data-art928="'+esc(key)+'" aria-label="Рассмотреть иллюстрацию · '+esc(key)+'"><img loading="lazy" decoding="async" src="'+esc(src)+'" alt="'+esc(illustration.artAlt)+'"></button><figcaption>'+esc(illustration.credit)+'</figcaption><details class="venue-original90"><summary>Источники и авторство</summary>'+link(illustration.source,'История и местоположение')+'</details></figure>';
+      if(illustration.thematic)return '<p class="monument-art-pending subtle">Рисунок по проверенной фотографии пока не готов.</p>';
       return '<figure class="venue-image venue-art90 house-illustration"><button type="button" class="venue-art-zoom" data-art928="'+esc(key)+'" aria-label="Рассмотреть иллюстрацию · '+esc(key)+'"><img loading="lazy" decoding="async" src="'+esc(src)+'" alt="'+esc(key)+'"></button><figcaption>'+esc(illustration.credit)+'</figcaption><details class="venue-original90"><summary>Источники и авторство</summary>'+link(illustration.source,'Фотографии на городском сайте')+' · '+link(illustration.reference,'Фоторепортаж о реставрации')+'</details></figure>';
     }
     const photo=window.venueHousePhotos?.[key];

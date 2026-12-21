@@ -15,7 +15,7 @@
   '<img alt=""><div class="choice928"><button type="button">Рисунок</button><button type="button">Фотография</button></div><p></p><a rel="noopener noreferrer" target="_blank">Источник фотографии</a> · <a rel="noopener noreferrer" target="_blank">Лицензия</a>');
  function view(name,photo){
   const im=window.venueArtRegistry?.[name]||window.venueHousePaintings?.[name]||window.venueHouseIllustrations?.[name]||window.venueMonumentArt?.[name];
-  if(!im||(im.status!=='approved'&&!im.local))return;
+  if(!im||im.thematic||(im.status!=='approved'&&!im.local))return;
   if(!im.originalLocal)photo=false;
   $(gallery,'h2').textContent=name;
   const src=photo?im.originalLocal:(im.art||im.local);
