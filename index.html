@@ -1,4 +1,4 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><link rel="manifest" href="manifest.webmanifest"><script src="boot.js"></script>
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><link rel="manifest" href="manifest.webmanifest"><script>document.documentElement.dataset.theme="night";document.documentElement.dataset.variant="1";try{const p=JSON.parse(localStorage.getItem("barnaul-preferences-v1")||"{}");if(p.theme==="rose")p.theme="india";if(["night","taiga","sunset","river","shanghai","india","japan","egypt","folk","mountain"].includes(p.theme))document.documentElement.dataset.theme=p.theme;document.documentElement.dataset.variant=[1,2,3].includes(p.variant)?p.variant:1}catch{}document.documentElement.classList.add("boot9");setTimeout(()=>document.documentElement.classList.remove("boot9"),1400)</script>
 <link rel="stylesheet" href="boot.css">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#07372d"><meta name="description" content="Гид по Барнаулу и Алтайскому краю: события, места, экскурсии и личный план."><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Куда сегодня?"><link rel="apple-touch-icon" href="app-apple.png"><link rel="icon" type="image/png" href="app-192.png"><title>Куда сегодня? — Барнаул</title><link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="settings.css">
@@ -6,19 +6,60 @@
 <header><a href="#home" class="brand"><span class="mark" aria-hidden="true">♜</span><span>Куда сегодня?<small class="brand-sub60">Гид по Барнаулу</small></span></a><span class="city">● &nbsp; Барнаул</span></header>
 <main><section class="hero"><div><p class="over">ГОРОДСКОЙ ГИД &nbsp; / &nbsp; АЛТАЙСКИЙ КРАЙ</p><h1>Выходной<br>в Барнауле<span>.</span></h1><p>Афиша, любимые места и прогулки вдоль Оби. Собери свой план на день.</p><a class="primary" href="#sections">Куда сегодня сходить? ↗</a></div><figure class="hero50-art"><img src="barnaul.webp" alt="Художественная иллюстрация города и реки"><figcaption>Художественная иллюстрация, не точная панорама города</figcaption></figure></section>
 <nav aria-label="Разделы"><a href="#home">Главная</a><a href="#sections">Все разделы</a><a href="#agenda">Афиша</a><a href="#discover">Подобрать отдых</a><a href="#routes">Маршруты</a><a href="#plan">Мой день <span id="count"></span></a></nav>
-<section id="panel" tabindex="-1" aria-live="polite"></section></main><footer><strong>Куда сегодня?</strong><span>Барнаул · городской гид</span><a id="download" href="https://kuda-segodnya-altai.adoredpath16.chatgpt.site/KUDA-Android.apk">Android · тестовая версия</a><a href="#home">Главная</a><a href="#sections">Все разделы</a><a href="#agenda">Афиша</a><a href="#routes">Маршруты</a><a href="#plan">Мой день</a><button type="button" data-report928>Обратная связь</button><a href="#illustrations">Барнаул в рисунках</a><a href="#about">О проекте</a><a href="#privacy">Конфиденциальность</a></footer><script src="data.js"></script>
-<script src="extra.js"></script>
-<script src="monuments.js"></script>
-<script src="venue-images.js"></script>
-<script src="house-paintings.js"></script>
-<script src="folders.js"></script>
-<script src="city.js"></script>
-<script src="week-snapshot.js"></script>
-<script src="regions.js"></script><script src="districts.js"></script><script src="programme.js"></script><script src="app.js"></script><script src="live.js"></script>
-<script src="journeys.js"></script>
-<script src="reviews.js"></script>
-<script src="settings.js"></script>
-<script src="mobile.js"></script>
-<script src="packs.js"></script>
-<script src="support.js"></script><script src="ready.js"></script>
+<section id="panel" tabindex="-1" aria-live="polite"><div id="opening-guide" style="padding:24px;text-align:center"><p role="status">Загружаем разделы гида…</p><a class="primary" href="restart.html">Восстановить запуск</a></div></section></main><footer><strong>Куда сегодня?</strong><span>Барнаул · городской гид</span><a id="download" href="https://kuda-segodnya-altai.adoredpath16.chatgpt.site/KUDA-Android.apk">Android · тестовая версия</a><a href="#home">Главная</a><a href="#sections">Все разделы</a><a href="#agenda">Афиша</a><a href="#routes">Маршруты</a><a href="#plan">Мой день</a><button type="button" data-report928>Обратная связь</button><a href="#illustrations">Барнаул в рисунках</a><a href="#about">О проекте</a><a href="#privacy">Конфиденциальность</a></footer>
+<script>
+window.editorial71=[];
+window.guideArt=()=> 'barnaul.webp';
+setTimeout(()=>{
+ const box=document.querySelector('#opening-guide [role=status]');
+ if(box)box.textContent='Не удалось открыть разделы. Проверьте интернет и восстановите запуск без удаления данных.';
+},10000);
+</script><script defer src="data.js"></script>
+<script defer src="extra.js"></script>
+<script defer src="monuments.js"></script>
+
+<script defer src="house-paintings.js"></script>
+<script defer src="folders.js"></script>
+<script defer src="city.js"></script>
+
+<script defer src="regions.js"></script><script defer src="districts.js"></script><script defer src="programme.js"></script><script defer src="app.js"></script><script defer src="live.js"></script>
+<script defer src="journeys.js"></script>
+<script defer src="reviews.js"></script>
+<script defer src="settings.js"></script>
+<script defer src="mobile.js"></script>
+<script defer src="packs.js"></script>
+<script defer src="support.js"></script><script defer src="ready.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded',()=>{
+ const panel=document.getElementById('panel');
+ if(document.getElementById('opening-guide'))return;
+ const regional=window.editorial71.slice();
+ function load(name,apply){
+  const el=document.createElement('script');
+  el.async=true;el.src=name;
+  el.onload=apply;
+  el.onerror=()=>{
+   const info=document.createElement('p');
+   info.textContent=name==='week-snapshot.js'?'Часть афиши не загрузилась. ':'Часть иллюстраций не загрузилась. ';
+   const retry=document.createElement('button');retry.textContent='Повторить';
+   retry.onclick=()=>{info.remove();load(name,apply)};
+   info.append(retry);panel.before(info);
+  };
+  document.head.append(el);
+ }
+ function redraw(){
+  if(!panel.contains(document.activeElement)&&!panel.querySelector('details[open], input:not([type=checkbox]):focus')&&!document.querySelector('dialog[open]'))render();
+ }
+ load('week-snapshot.js',()=>{
+  if(!window.bundledWeek)return;
+  window.editorial71.push(...regional);
+  for(const e of window.editorial71)if(e.introduced===926||e.introduced===928)newListings926.set(e.venue,e.city);
+  window.dispatchEvent(new Event('guide-week-ready'));
+  if(['','#home','#sections'].includes(location.hash))redraw();
+ });
+ load('venue-images.js',()=>{
+  if(['','#home','#sections','#illustrations'].includes(location.hash)||/^#(section-|venue-)/.test(location.hash))redraw();
+ });
+},{once:true});
+</script>
 </body></html>

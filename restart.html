@@ -1,0 +1,30 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Куда сегодня? · Восстановление запуска</title>
+<style>body{background:#092b25;color:#fff0c9;font:17px/1.5 system-ui;max-width:32rem;margin:14vh auto;padding:20px}h1{font-family:Georgia,serif}a{display:inline-block;background:#f4d685;color:#092b25;padding:10px 18px;border-radius:12px;text-decoration:none}</style>
+<h1>Куда сегодня?</h1><p role="status">Обновляем файлы гида. Сохранённые места и переписка останутся на устройстве.</p>
+<a href="./">Открыть гид</a>
+<script>
+(async()=>{
+ const status=document.querySelector('[role=status]');
+ const go=()=>location.replace('./');
+ if(!('serviceWorker' in navigator))return go();
+ try{
+  const sw=navigator.serviceWorker;
+  const reg=await sw.getRegistration('./');
+  if(!reg||!reg.active)return go();
+  let finished=false;
+  const done=()=>{if(!finished){finished=true;go()}};
+  sw.addEventListener('controllerchange',done,{once:true});
+  const timeout=setTimeout(()=>{status.textContent='Обновление занимает больше времени. Можно открыть гид или повторить попытку позже.'},30000);
+  if(!reg.waiting&&!reg.installing)await reg.update();
+  const worker=reg.installing||reg.waiting;
+  if(!worker)return done();
+  const change=()=>{
+   if(worker.state==='installed')worker.postMessage({type:'ACTIVATE_UPDATE'});
+   if(worker.state==='activated')done();
+   if(worker.state==='redundant'){clearTimeout(timeout);status.textContent='Не удалось загрузить файлы обновления. Проверьте подключение и обновите страницу.'}
+  };
+  worker.addEventListener('statechange',change);change();
+ }catch{status.textContent='Не удалось проверить обновление. Откройте гид или повторите попытку позже.'}
+})();
+</script></html>

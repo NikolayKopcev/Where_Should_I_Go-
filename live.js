@@ -92,6 +92,12 @@
     }finally{fetching=false}
   }
   events.splice(0,events.length,...merge926({events:[...events]},superseded22));indexEvents();
+  window.addEventListener('guide-week-ready',()=>{
+    const bundled=window.bundledWeek;
+    if(valid(bundled)&&bundled.through>=today()&&(!latest||bundled.updatedAt>latest.updatedAt))display(bundled,true);
+    else if(latest)display(latest,true);
+    else {events.splice(0,events.length,...merge926({events:[...events]},superseded22));indexEvents();render()}
+  },{once:true});
   if(valid(window.bundledWeek)&&window.bundledWeek.through>=today()) display(window.bundledWeek,true);
   try{const saved=JSON.parse(localStorage.getItem(storageKey));if(valid(saved)&&saved.through>=today()&&(!latest||saved.updatedAt>=latest.updatedAt))display(saved,true)}catch{}
   const button=document.createElement('button');
