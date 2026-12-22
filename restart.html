@@ -10,6 +10,13 @@
  if(!('serviceWorker' in navigator))return go();
  try{
   const sw=navigator.serviceWorker;
+  let detail='';
+  sw.addEventListener('message',event=>{
+   if(event.data?.type==='GUIDE_INSTALL_ERROR'){
+    detail=' Файл '+event.data.asset+' ('+event.data.reason+').';
+    status.textContent='Не удалось обновить гид.'+detail;
+   }
+  });
   const reg=await sw.getRegistration('./');
   if(!reg||!reg.active)return go();
   let finished=false;
@@ -22,7 +29,7 @@
   const change=()=>{
    if(worker.state==='installed')worker.postMessage({type:'ACTIVATE_UPDATE'});
    if(worker.state==='activated')done();
-   if(worker.state==='redundant'){clearTimeout(timeout);status.textContent='Не удалось загрузить файлы обновления. Проверьте подключение и обновите страницу.'}
+   if(worker.state==='redundant'){clearTimeout(timeout);status.textContent='Не удалось загрузить файлы обновления. Проверьте подключение и обновите страницу.'+detail}
   };
   worker.addEventListener('statechange',change);change();
  }catch{status.textContent='Не удалось проверить обновление. Откройте гид или повторите попытку позже.'}

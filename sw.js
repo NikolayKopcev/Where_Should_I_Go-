@@ -29,11 +29,27 @@ self.addEventListener('install', event => {
           try{
             let copy=last?await last.match(url):null;
             if(!copy||!copy.ok||copy.redirected||await digest(copy)!==HASHES[n]){
-              copy=await fetch(new Request(url,{cache:'reload',credentials:'same-origin',redirect:'error'}));
-              if(!copy.ok||copy.redirected||await digest(copy)!==HASHES[n])throw Error('Cannot validate '+SHELL[n]);
+              for(let attempt=0;attempt<3;attempt++){
+                const target=new URL(url);
+                if(attempt || last)target.searchParams.set('revision',HASHES[n].slice(0,16)+'-'+attempt);
+                const controller=new AbortController();
+                const timer=setTimeout(()=>controller.abort(),20000);
+                try{
+                  copy=await fetch(target.href,{cache:'no-store',credentials:'same-origin',redirect:'error',signal:controller.signal});
+                  if(copy.ok&&!copy.redirected&&await digest(copy)===HASHES[n])break;
+                  throw Error('Invalid digest or HTTP '+copy.status);
+                }catch(err){
+                  if(attempt===2)throw err;
+                  await new Promise(resolve=>setTimeout(resolve,500*(attempt+1)));
+                }finally{clearTimeout(timer)}
+              }
             }
             await cache.put(url,copy);
-          }catch(error){failed=error;}
+          }catch(error){
+            failed=error;
+            const tabs=await self.clients.matchAll({type:'window',includeUncontrolled:true});
+            for(const tab of tabs)if(tab.url.startsWith(scope))tab.postMessage({type:'GUIDE_INSTALL_ERROR',asset:SHELL[n],reason:error.name});
+          }
         }
       }
       await Promise.all(Array.from({length:6},fill));
